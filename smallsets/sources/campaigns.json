@@ -1,0 +1,12 @@
+{
+ "what": "Criteo attribution data: 16.5 million banner views in 30 days with purchases (CC BY-NC-SA 4.0)",
+ "address": "https://huggingface.co/datasets/criteo/criteo-attribution-dataset/resolve/904188a63cbad78bee43cd26ff5ee4ac77903986/{file}",
+ "listed_utc": "2026-12-23",
+ "files": [
+  [
+   "criteo_attribution_dataset.tsv.gz",
+   653015824,
+   "94ac7a465564349bc7ba008602211d5990a3c53cc133abc0aadef61ea2391a98"
+  ]
+ ]
+}

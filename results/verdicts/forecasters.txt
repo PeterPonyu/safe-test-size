@@ -1,0 +1,7 @@
+forecasters: 106 clear pairs of 44 competitors; 4 affected, 0 of 121 after recalibration
+
+1. at least 5 % of clear pairs mostly wrong at one size up to 50:  missed   3.8 % at 10, 2.8 % at 20, 0.9 % at 50
+2. size law within a factor of 2 for at least 80 % of them:  met   4 of 4
+3. the first rule holds without the most frequent false winner:  missed   2.0 % at most, without that forecaster
+
+Wrongly winning, number of pairs: three forecasters of ForecastBench, 2, 1 and 1

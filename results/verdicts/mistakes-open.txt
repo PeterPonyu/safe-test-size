@@ -1,0 +1,84 @@
+
+census, open data
+396 clear pairs, 57 affected; the worse model is mistaken in 14.6 to 48.7 % of the examples
+met     1. the middle last wrong size holds between half and twice ln(2/p) mistakes of the worse model:  p < 0.05: 5.6, allowed 1.8 to 7.4; p < 0.005: 10.2, allowed 3.0 to 12.0
+met     2. once a test set holds 30 mistakes of the worse model on average, at most 2 % of the clear pairs are still mostly wrong:  5 of 396 pairs
+met     3. t-test at p < .05, believed only if the winner made at least 3 mistakes: names the worse model in at most 2.5 % of the sets at every size, affected pairs:  0.38/1.45/1.44 % at 10/20/50 examples; without the condition 3.42/2.62/1.47 %
+
+Beside the criteria: names the worse / the better model (%), p < .05, at 10/20/50 examples
+  affected, winner with at least 0 mistakes: 3.42/2.62/1.47  /  1.13/2.18/5.30
+  affected, winner with at least 1 mistakes: 2.33/2.45/1.47  /  1.07/2.16/5.30
+  affected, winner with at least 3 mistakes: 0.38/1.45/1.44  /  0.65/1.98/5.29
+  other clear pairs, winner with at least 0 mistakes: 0.37/0.32/0.20  /  13.25/18.59/29.53
+  other clear pairs, winner with at least 1 mistakes: 0.33/0.31/0.20  /  10.23/18.11/29.53
+  other clear pairs, winner with at least 3 mistakes: 0.16/0.26/0.20  /  1.89/13.04/29.41
+
+tables, open data
+1094 clear pairs, 128 affected; the worse model is mistaken in 0.0175 to 50.7 % of the examples
+met     1. the middle last wrong size holds between half and twice ln(2/p) mistakes of the worse model:  p < 0.05: 4.2, allowed 1.8 to 7.4; p < 0.005: 8.1, allowed 3.0 to 12.0
+met     2. once a test set holds 30 mistakes of the worse model on average, at most 2 % of the clear pairs are still mostly wrong:  0 of 1094 pairs
+met     3. t-test at p < .05, believed only if the winner made at least 3 mistakes: names the worse model in at most 2.5 % of the sets at every size, affected pairs:  0.34/0.83/0.98 % at 10/20/50 examples; without the condition 8.53/6.75/3.98 %
+
+Beside the criteria: names the worse / the better model (%), p < .05, at 10/20/50 examples
+  affected, winner with at least 0 mistakes: 8.53/6.75/3.98  /  1.09/1.78/4.37
+  affected, winner with at least 1 mistakes: 1.42/1.73/1.49  /  0.90/1.57/3.75
+  affected, winner with at least 3 mistakes: 0.34/0.83/0.98  /  0.64/1.28/3.35
+  other clear pairs, winner with at least 0 mistakes: 0.23/0.19/0.15  /  22.12/27.79/40.18
+  other clear pairs, winner with at least 1 mistakes: 0.18/0.17/0.13  /  9.52/18.98/33.17
+  other clear pairs, winner with at least 3 mistakes: 0.10/0.13/0.12  /  1.04/9.50/28.33
+
+chat, open data
+348 clear pairs, 25 affected; the worse model is mistaken in 29.4 to 74.9 % of the examples
+met     1. the middle last wrong size holds between half and twice ln(2/p) mistakes of the worse model:  p < 0.05: 3.8, allowed 1.8 to 7.4; p < 0.005: 6.5, allowed 3.0 to 12.0
+met     2. once a test set holds 30 mistakes of the worse model on average, at most 2 % of the clear pairs are still mostly wrong:  0 of 348 pairs
+met     3. t-test at p < .05, believed only if the winner made at least 3 mistakes: names the worse model in at most 2.5 % of the sets at every size, affected pairs:  0.56/1.00/0.39 % at 10/20/50 examples; without the condition 2.33/1.24/0.39 %
+
+Beside the criteria: names the worse / the better model (%), p < .05, at 10/20/50 examples
+  affected, winner with at least 0 mistakes: 2.33/1.24/0.39  /  2.37/6.14/16.95
+  affected, winner with at least 1 mistakes: 1.93/1.23/0.39  /  2.37/6.14/16.95
+  affected, winner with at least 3 mistakes: 0.56/1.00/0.39  /  2.24/6.12/16.95
+  other clear pairs, winner with at least 0 mistakes: 0.28/0.18/0.06  /  14.17/30.31/55.99
+  other clear pairs, winner with at least 1 mistakes: 0.24/0.18/0.06  /  13.16/30.20/55.99
+  other clear pairs, winner with at least 3 mistakes: 0.12/0.16/0.06  /  7.13/27.95/55.98
+
+questions, open data
+161 clear pairs, 2 affected; the worse model is mistaken in 23.5 to 73 % of the examples
+too few pairs  1. the middle last wrong size holds between half and twice ln(2/p) mistakes of the worse model:  p < 0.05: 8.3, allowed 1.8 to 7.4; p < 0.005: 15.6, allowed 3.0 to 12.0
+met     2. once a test set holds 30 mistakes of the worse model on average, at most 2 % of the clear pairs are still mostly wrong:  0 of 161 pairs
+too few pairs  3. t-test at p < .05, believed only if the winner made at least 3 mistakes: names the worse model in at most 2.5 % of the sets at every size, affected pairs:  2.14/1.90/0.90 % at 10/20/50 examples; without the condition 2.76/1.90/0.90 %
+
+Beside the criteria: names the worse / the better model (%), p < .05, at 10/20/50 examples
+  affected, winner with at least 0 mistakes: 2.76/1.90/0.90  /  1.88/3.23/7.00
+  affected, winner with at least 1 mistakes: 2.74/1.90/0.90  /  1.88/3.23/7.00
+  affected, winner with at least 3 mistakes: 2.14/1.90/0.90  /  1.83/3.23/7.00
+  other clear pairs, winner with at least 0 mistakes: 0.16/0.11/0.06  /  25.87/40.88/63.99
+  other clear pairs, winner with at least 1 mistakes: 0.16/0.11/0.06  /  23.82/40.73/63.99
+  other clear pairs, winner with at least 3 mistakes: 0.11/0.11/0.06  /  10.83/37.44/63.97
+
+photos, open data
+1558 clear pairs, 208 affected; the worse model is mistaken in 26.9 to 55.5 % of the examples
+met     1. the middle last wrong size holds between half and twice ln(2/p) mistakes of the worse model:  p < 0.05: 3.5, allowed 1.8 to 7.4; p < 0.005: 5.8, allowed 3.0 to 12.0
+met     2. once a test set holds 30 mistakes of the worse model on average, at most 2 % of the clear pairs are still mostly wrong:  0 of 1558 pairs
+met     3. t-test at p < .05, believed only if the winner made at least 3 mistakes: names the worse model in at most 2.5 % of the sets at every size, affected pairs:  0.59/0.88/0.38 % at 10/20/50 examples; without the condition 1.92/1.02/0.38 %
+
+Beside the criteria: names the worse / the better model (%), p < .05, at 10/20/50 examples
+  affected, winner with at least 0 mistakes: 1.92/1.02/0.38  /  2.04/6.14/17.16
+  affected, winner with at least 1 mistakes: 1.62/1.02/0.38  /  2.00/6.13/17.16
+  affected, winner with at least 3 mistakes: 0.59/0.88/0.38  /  1.40/5.84/17.16
+  other clear pairs, winner with at least 0 mistakes: 0.21/0.17/0.08  /  14.27/28.85/51.52
+  other clear pairs, winner with at least 1 mistakes: 0.20/0.17/0.08  /  13.54/28.79/51.52
+  other clear pairs, winner with at least 3 mistakes: 0.13/0.16/0.08  /  7.53/27.18/51.52
+
+photos-hard, open data
+1636 clear pairs, 1 affected; the worse model is mistaken in 64 to 100 % of the examples
+too few pairs  1. the middle last wrong size holds between half and twice ln(2/p) mistakes of the worse model:  p < 0.05: 6.7, allowed 1.8 to 7.4; p < 0.005: 11.6, allowed 3.0 to 12.0
+met     2. once a test set holds 30 mistakes of the worse model on average, at most 2 % of the clear pairs are still mostly wrong:  0 of 1636 pairs
+too few pairs  3. t-test at p < .05, believed only if the winner made at least 3 mistakes: names the worse model in at most 2.5 % of the sets at every size, affected pairs:  2.04/1.35/0.61 % at 10/20/50 examples; without the condition 2.04/1.35/0.61 %
+
+Beside the criteria: names the worse / the better model (%), p < .05, at 10/20/50 examples
+  affected, winner with at least 0 mistakes: 2.04/1.35/0.61  /  2.96/4.61/8.26
+  affected, winner with at least 1 mistakes: 2.04/1.35/0.61  /  2.96/4.61/8.26
+  affected, winner with at least 3 mistakes: 2.04/1.35/0.61  /  2.96/4.61/8.26
+  other clear pairs, winner with at least 0 mistakes: 0.19/0.10/0.03  /  38.52/58.52/77.23
+  other clear pairs, winner with at least 1 mistakes: 0.19/0.10/0.03  /  38.52/58.52/77.23
+  other clear pairs, winner with at least 3 mistakes: 0.19/0.10/0.03  /  38.39/58.52/77.23

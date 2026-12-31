@@ -1,0 +1,618 @@
+{
+ "what": "tables of the OpenML benchmark suites with at least 20,000 rows and at most 200 columns",
+ "looked at": 171,
+ "tables": [
+  {
+   "number": 1169,
+   "name": "airlines",
+   "version": 1,
+   "rows": 539383,
+   "columns": 7,
+   "suites": [
+    "AutoML benchmark"
+   ],
+   "address": "https://data.openml.org/datasets/0000/1169/dataset_1169.pq",
+   "target": "Delay",
+   "md5": "2c1189a18602a2cfdfe952b7d262562b",
+   "licence": "Public",
+   "ignore": []
+  },
+  {
+   "number": 45047,
+   "name": "Airlines_DepDelay_1M",
+   "version": 6,
+   "rows": 1000000,
+   "columns": 5,
+   "suites": [
+    "Grinsztajn regression, categorical"
+   ],
+   "address": "https://data.openml.org/datasets/0004/45047/dataset_45047.pq",
+   "target": "DepDelay",
+   "md5": "d21c77b80f52d721d3b3308aedc3fe1b",
+   "licence": "CC0",
+   "ignore": []
+  },
+  {
+   "number": 41147,
+   "name": "albert",
+   "version": 1,
+   "rows": 425240,
+   "columns": 78,
+   "suites": [
+    "AutoML benchmark"
+   ],
+   "address": "https://data.openml.org/datasets/0004/41147/dataset_41147.pq",
+   "target": "class",
+   "md5": "4a65b416c083b01ef6924dce795042c7",
+   "licence": "Public",
+   "ignore": []
+  },
+  {
+   "number": 45046,
+   "name": "Allstate_Claims_Severity",
+   "version": 4,
+   "rows": 188318,
+   "columns": 124,
+   "suites": [
+    "Grinsztajn regression, categorical"
+   ],
+   "address": "https://data.openml.org/datasets/0004/45046/dataset_45046.pq",
+   "target": "loss",
+   "md5": "fc83be7db60f5fc49a2e7e7c65f108fb",
+   "licence": "Public",
+   "ignore": []
+  },
+  {
+   "number": 4135,
+   "name": "Amazon_employee_access",
+   "version": 1,
+   "rows": 32769,
+   "columns": 9,
+   "suites": [
+    "AutoML benchmark"
+   ],
+   "address": "https://data.openml.org/datasets/0000/4135/dataset_4135.pq",
+   "target": "target",
+   "md5": "5502ee73e563ddf5b699ffe0c633905b",
+   "licence": "Public",
+   "ignore": []
+  },
+  {
+   "number": 41138,
+   "name": "APSFailure",
+   "version": 1,
+   "rows": 76000,
+   "columns": 170,
+   "suites": [
+    "AutoML benchmark"
+   ],
+   "address": "https://data.openml.org/datasets/0004/41138/dataset_41138.pq",
+   "target": "class",
+   "md5": "14a8649c09f8f46961a7ba1ca92daf7b",
+   "licence": "CC0",
+   "ignore": []
+  },
+  {
+   "number": 1461,
+   "name": "bank-marketing",
+   "version": 1,
+   "rows": 45211,
+   "columns": 16,
+   "suites": [
+    "OpenML-CC18",
+    "AutoML benchmark"
+   ],
+   "address": "https://data.openml.org/datasets/0000/1461/dataset_1461.pq",
+   "target": "Class",
+   "md5": "b29d2eb78e508569fd41172c97bda00e",
+   "licence": "Public",
+   "ignore": []
+  },
+  {
+   "number": 42733,
+   "name": "Click_prediction_small",
+   "version": 10,
+   "rows": 39948,
+   "columns": 11,
+   "suites": [
+    "AutoML benchmark"
+   ],
+   "address": "https://data.openml.org/datasets/0004/42733/dataset_42733.pq",
+   "target": "click",
+   "md5": "8e4f8ea8a01f19d351c8bac7c4560c0d",
+   "licence": "Public",
+   "ignore": [
+    "url_hash",
+    "query_id"
+   ]
+  },
+  {
+   "number": 40668,
+   "name": "connect-4",
+   "version": 2,
+   "rows": 67557,
+   "columns": 42,
+   "suites": [
+    "OpenML-CC18",
+    "AutoML benchmark"
+   ],
+   "address": "https://data.openml.org/datasets/0004/40668/dataset_40668.pq",
+   "target": "class",
+   "md5": "1e84a44f5994bc14039544917cca265e",
+   "licence": "public",
+   "ignore": []
+  },
+  {
+   "number": 1596,
+   "name": "covertype",
+   "version": 4,
+   "rows": 581012,
+   "columns": 54,
+   "suites": [
+    "AutoML benchmark"
+   ],
+   "address": "https://data.openml.org/datasets/0000/1596/dataset_1596.pq",
+   "target": "class",
+   "md5": "521cdee1fd153f0b4e912435633e7ff5",
+   "licence": "Public",
+   "ignore": []
+  },
+  {
+   "number": 45034,
+   "name": "delays_zurich_transport",
+   "version": 3,
+   "rows": 5465575,
+   "columns": 8,
+   "suites": [
+    "Grinsztajn regression, numerical"
+   ],
+   "address": "https://data.openml.org/datasets/0004/45034/dataset_45034.pq",
+   "target": "delay",
+   "md5": "1dfb70692d795e43b86d6bf1c82465ae",
+   "licence": "CCZero",
+   "ignore": []
+  },
+  {
+   "number": 4541,
+   "name": "Diabetes130US",
+   "version": 1,
+   "rows": 101766,
+   "columns": 49,
+   "suites": [
+    "AutoML benchmark"
+   ],
+   "address": "https://data.openml.org/datasets/0000/4541/dataset_4541.pq",
+   "target": "readmitted",
+   "md5": "6608dee4fb68f6bdb8abdf4135d56330",
+   "licence": "Public",
+   "ignore": []
+  },
+  {
+   "number": 44059,
+   "name": "diamonds",
+   "version": 5,
+   "rows": 53940,
+   "columns": 9,
+   "suites": [
+    "Grinsztajn regression, categorical"
+   ],
+   "address": "https://data.openml.org/datasets/0004/44059/dataset_44059.pq",
+   "target": "price",
+   "md5": "4335563605b498a5fbd73dc3fdb8179a",
+   "licence": "public domain",
+   "ignore": []
+  },
+  {
+   "number": 41167,
+   "name": "dionis",
+   "version": 1,
+   "rows": 416188,
+   "columns": 60,
+   "suites": [
+    "AutoML benchmark"
+   ],
+   "address": "https://data.openml.org/datasets/0004/41167/dataset_41167.pq",
+   "target": "class",
+   "md5": "e136ca6ba52759fe78f351ff0cb7df37",
+   "licence": "Public",
+   "ignore": []
+  },
+  {
+   "number": 151,
+   "name": "electricity",
+   "version": 1,
+   "rows": 45312,
+   "columns": 8,
+   "suites": [
+    "OpenML-CC18"
+   ],
+   "address": "https://data.openml.org/datasets/0000/0151/dataset_151.pq",
+   "target": "class",
+   "md5": "8ca97867d960ae029ae3a9ac2c923d34",
+   "licence": "Public",
+   "ignore": []
+  },
+  {
+   "number": 41169,
+   "name": "helena",
+   "version": 1,
+   "rows": 65196,
+   "columns": 27,
+   "suites": [
+    "AutoML benchmark"
+   ],
+   "address": "https://data.openml.org/datasets/0004/41169/dataset_41169.pq",
+   "target": "class",
+   "md5": "59aa07f11a37efd3c183b505c3ced558",
+   "licence": "Public",
+   "ignore": []
+  },
+  {
+   "number": 42769,
+   "name": "Higgs",
+   "version": 3,
+   "rows": 1000000,
+   "columns": 28,
+   "suites": [
+    "AutoML benchmark"
+   ],
+   "address": "https://data.openml.org/datasets/0004/42769/dataset_42769.pq",
+   "target": "target",
+   "md5": "462a8d5b7502eef3ab2215fa6df6d8cc",
+   "licence": "Public",
+   "ignore": []
+  },
+  {
+   "number": 44139,
+   "name": "house_16H",
+   "version": 11,
+   "rows": 22784,
+   "columns": 16,
+   "suites": [
+    "Grinsztajn regression, numerical"
+   ],
+   "address": "https://data.openml.org/datasets/0004/44139/dataset_44139.pq",
+   "target": "price",
+   "md5": "50351557d3fcdb02e8215b04144fb105",
+   "licence": "Public",
+   "ignore": []
+  },
+  {
+   "number": 44066,
+   "name": "house_sales",
+   "version": 7,
+   "rows": 21613,
+   "columns": 17,
+   "suites": [
+    "Grinsztajn regression, categorical"
+   ],
+   "address": "https://data.openml.org/datasets/0004/44066/dataset_44066.pq",
+   "target": "price",
+   "md5": "49295d57c9e932d55d41c5752650f4d2",
+   "licence": "CC0 Public Domain",
+   "ignore": []
+  },
+  {
+   "number": 44138,
+   "name": "houses",
+   "version": 6,
+   "rows": 20640,
+   "columns": 8,
+   "suites": [
+    "Grinsztajn regression, numerical"
+   ],
+   "address": "https://data.openml.org/datasets/0004/44138/dataset_44138.pq",
+   "target": "medianhousevalue",
+   "md5": "41f7f007981829d3d29d359709fce25d",
+   "licence": "Public",
+   "ignore": []
+  },
+  {
+   "number": 41168,
+   "name": "jannis",
+   "version": 1,
+   "rows": 83733,
+   "columns": 54,
+   "suites": [
+    "AutoML benchmark"
+   ],
+   "address": "https://data.openml.org/datasets/0004/41168/dataset_41168.pq",
+   "target": "class",
+   "md5": "d746ee8959c97962216063096aa3be5f",
+   "licence": "Public",
+   "ignore": []
+  },
+  {
+   "number": 41027,
+   "name": "jungle_chess_2pcs_raw_endgame_complete",
+   "version": 1,
+   "rows": 44819,
+   "columns": 6,
+   "suites": [
+    "OpenML-CC18",
+    "AutoML benchmark"
+   ],
+   "address": "https://data.openml.org/datasets/0004/41027/dataset_41027.pq",
+   "target": "class",
+   "md5": "25ca110c24c9dc3ffdcb5c2453382778",
+   "licence": "Public",
+   "ignore": []
+  },
+  {
+   "number": 42746,
+   "name": "KDDCup99",
+   "version": 5,
+   "rows": 4898431,
+   "columns": 41,
+   "suites": [
+    "AutoML benchmark"
+   ],
+   "address": "https://data.openml.org/datasets/0004/42746/dataset_42746.pq",
+   "target": "target",
+   "md5": "9f61c36b09c3f4bee8af91d2cf98e777",
+   "licence": "Public",
+   "ignore": []
+  },
+  {
+   "number": 41162,
+   "name": "kick",
+   "version": 1,
+   "rows": 72983,
+   "columns": 32,
+   "suites": [
+    "AutoML benchmark"
+   ],
+   "address": "https://data.openml.org/datasets/0004/41162/dataset_41162.pq",
+   "target": "IsBadBuy",
+   "md5": "41360a49eb0efcb1ba67ea12f939ae4e",
+   "licence": "CC0",
+   "ignore": []
+  },
+  {
+   "number": 6,
+   "name": "letter",
+   "version": 1,
+   "rows": 20000,
+   "columns": 16,
+   "suites": [
+    "OpenML-CC18"
+   ],
+   "address": "https://data.openml.org/datasets/0000/0006/dataset_6.pq",
+   "target": "class",
+   "md5": "9d8a79dccd72f429b67b88387e994db8",
+   "licence": "Public",
+   "ignore": []
+  },
+  {
+   "number": 44146,
+   "name": "medical_charges",
+   "version": 11,
+   "rows": 163065,
+   "columns": 3,
+   "suites": [
+    "Grinsztajn regression, numerical"
+   ],
+   "address": "https://data.openml.org/datasets/0004/44146/dataset_44146.pq",
+   "target": "AverageTotalPayments",
+   "md5": "dd8a296c2a6295bf9c4e123a38c39d16",
+   "licence": "Public Domain (CC0)",
+   "ignore": []
+  },
+  {
+   "number": 41150,
+   "name": "MiniBooNE",
+   "version": 1,
+   "rows": 130064,
+   "columns": 50,
+   "suites": [
+    "AutoML benchmark"
+   ],
+   "address": "https://data.openml.org/datasets/0004/41150/dataset_41150.pq",
+   "target": "signal",
+   "md5": "400fbfb8eaea0c1165ecedbafd517b98",
+   "licence": "CC0",
+   "ignore": []
+  },
+  {
+   "number": 1486,
+   "name": "nomao",
+   "version": 1,
+   "rows": 34465,
+   "columns": 118,
+   "suites": [
+    "OpenML-CC18",
+    "AutoML benchmark"
+   ],
+   "address": "https://data.openml.org/datasets/0000/1486/dataset_1486.pq",
+   "target": "Class",
+   "md5": "8fc1ac73fbe5236892e166f9f24d7221",
+   "licence": "Public",
+   "ignore": []
+  },
+  {
+   "number": 23517,
+   "name": "numerai28.6",
+   "version": 2,
+   "rows": 96320,
+   "columns": 21,
+   "suites": [
+    "OpenML-CC18",
+    "AutoML benchmark"
+   ],
+   "address": "https://data.openml.org/datasets/0002/23517/dataset_23517.pq",
+   "target": "attribute_21",
+   "md5": "2a24bac4b82d3455436f6bcc328946a3",
+   "licence": "Public",
+   "ignore": []
+  },
+  {
+   "number": 44065,
+   "name": "nyc-taxi-green-dec-2016",
+   "version": 9,
+   "rows": 581835,
+   "columns": 16,
+   "suites": [
+    "Grinsztajn regression, categorical"
+   ],
+   "address": "https://data.openml.org/datasets/0004/44065/dataset_44065.pq",
+   "target": "tip_amount",
+   "md5": "444a85036847e7301d1abd0d7e0ed1f2",
+   "licence": "Public",
+   "ignore": []
+  },
+  {
+   "number": 42734,
+   "name": "okcupid-stem",
+   "version": 3,
+   "rows": 50789,
+   "columns": 19,
+   "suites": [
+    "AutoML benchmark"
+   ],
+   "address": "https://data.openml.org/datasets/0004/42734/dataset_42734.pq",
+   "target": "job",
+   "md5": "87ad59b136b0e6f4a78ed4fad638b244",
+   "licence": "Public",
+   "ignore": [
+    "last_online"
+   ]
+  },
+  {
+   "number": 44068,
+   "name": "particulate-matter-ukair-2017",
+   "version": 3,
+   "rows": 394299,
+   "columns": 6,
+   "suites": [
+    "Grinsztajn regression, categorical"
+   ],
+   "address": "https://data.openml.org/datasets/0004/44068/dataset_44068.pq",
+   "target": "PM.sub.10..sub..particulate.matter..Hourly.measured.",
+   "md5": "6545866edd4ffe1f528e0cdf2684bc7b",
+   "licence": "Open Government Licence (OGL)",
+   "ignore": []
+  },
+  {
+   "number": 42742,
+   "name": "porto-seguro",
+   "version": 3,
+   "rows": 595212,
+   "columns": 57,
+   "suites": [
+    "AutoML benchmark"
+   ],
+   "address": "https://data.openml.org/datasets/0004/42742/dataset_42742.pq",
+   "target": "target",
+   "md5": "566f4952b65d0e6899d114f61b6210b9",
+   "licence": "Public",
+   "ignore": []
+  },
+  {
+   "number": 45038,
+   "name": "road-safety",
+   "version": 7,
+   "rows": 111762,
+   "columns": 32,
+   "suites": [
+    "Grinsztajn, categorical"
+   ],
+   "address": "https://data.openml.org/datasets/0004/45038/dataset_45038.pq",
+   "target": "SexofDriver",
+   "md5": "79369322795e0ec45bff4d67ad9da128",
+   "licence": "Public",
+   "ignore": []
+  },
+  {
+   "number": 45043,
+   "name": "seattlecrime6",
+   "version": 3,
+   "rows": 52031,
+   "columns": 4,
+   "suites": [
+    "Grinsztajn regression, categorical"
+   ],
+   "address": "https://data.openml.org/datasets/0004/45043/dataset_45043.pq",
+   "target": "ReportedTime",
+   "md5": "e020f90c1a7fb76e5a50b8b11759eb1c",
+   "licence": "CC0",
+   "ignore": []
+  },
+  {
+   "number": 42732,
+   "name": "sf-police-incidents",
+   "version": 6,
+   "rows": 2215023,
+   "columns": 8,
+   "suites": [
+    "AutoML benchmark"
+   ],
+   "address": "https://data.openml.org/datasets/0004/42732/dataset_42732.pq",
+   "target": "ViolentCrime",
+   "md5": "b3f78307595ee46426d0c33b23394d67",
+   "licence": "CC0",
+   "ignore": [
+    "IncidntNum"
+   ]
+  },
+  {
+   "number": 44069,
+   "name": "SGEMM_GPU_kernel_performance",
+   "version": 4,
+   "rows": 241600,
+   "columns": 9,
+   "suites": [
+    "Grinsztajn regression, categorical"
+   ],
+   "address": "https://data.openml.org/datasets/0004/44069/dataset_44069.pq",
+   "target": "Run1",
+   "md5": "7d782655638feab5ab0977ef8f69768a",
+   "licence": "CC BY 4.0",
+   "ignore": []
+  },
+  {
+   "number": 40685,
+   "name": "shuttle",
+   "version": 1,
+   "rows": 58000,
+   "columns": 9,
+   "suites": [
+    "AutoML benchmark"
+   ],
+   "address": "https://data.openml.org/datasets/0004/40685/dataset_40685.pq",
+   "target": "class",
+   "md5": "898301c06eebd6e4bbb893bf65d0ae92",
+   "licence": "public",
+   "ignore": []
+  },
+  {
+   "number": 44148,
+   "name": "superconduct",
+   "version": 4,
+   "rows": 21263,
+   "columns": 79,
+   "suites": [
+    "Grinsztajn regression, numerical"
+   ],
+   "address": "https://data.openml.org/datasets/0004/44148/dataset_44148.pq",
+   "target": "criticaltemp",
+   "md5": "e8b8531bca2e52e17c27838c3ef231d2",
+   "licence": "CC BY 4.0",
+   "ignore": []
+  },
+  {
+   "number": 41166,
+   "name": "volkert",
+   "version": 1,
+   "rows": 58310,
+   "columns": 180,
+   "suites": [
+    "AutoML benchmark"
+   ],
+   "address": "https://data.openml.org/datasets/0004/41166/dataset_41166.pq",
+   "target": "class",
+   "md5": "aea21c2b8ca8b42afbf35b28346dc6b7",
+   "licence": "Public",
+   "ignore": []
+  }
+ ]
+}

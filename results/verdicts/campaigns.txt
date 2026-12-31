@@ -1,0 +1,25 @@
+27 clear pairs of 10 models; 4 affected; 4.87 % of the views led to a purchase
+
+met     1. at least 5 % of the clear pairs are mostly wrong at one size with 1 to 10 expected purchases:  15 % at 1, 11 % at 2, 11 % at 3, 11 % at 5, 11 % at 7, 11 % at 10
+met     2. size formula within a factor of two for at least 80 % of them:  4 of 4, median ratio 0.94
+missed  3. the last wrong size has 3 to 30 expected purchases for at least 80 % of them:  3 of 4: 4.3, 22.2, 27.8, 52.2
+missed  4a. repaired test, affected pairs: names the wrong model in at most 2.5 % of the sets at every size:  2.9/2.8/2.4/2.2/1.8/1.4 %, t-test 1.6/1.6/2.0/2.2/2.0/1.6
+met     4c. repaired test, affected pairs: names the right one at least as often as the t-test:  2.2/2.3/2.5/2.8/3.4/4.5 %, t-test 0.4/0.7/1.4/1.9/2.5/3.6
+met     4b. repaired test, other pairs: names the wrong model in at most 2.5 % of the sets at every size:  0.3/0.4/0.4/0.3/0.3/0.2 %, t-test 0.1/0.1/0.2/0.2/0.2/0.2
+
+Beside the criteria
+  affected: plain network over factorization machine; wide and deep over factorization machine; DeepFM over factorization machine; deep and cross over factorization machine
+  chosen by log loss, as trained: 27 clear pairs, mostly wrong at 1/2/3/5/7/10 expected purchases: 15/11/11/11/11/11 %; formula 4 of 4
+  chosen by log loss, recalibrated: 29 clear pairs, mostly wrong at 1/2/3/5/7/10 expected purchases: 0/0/0/14/17/10 %; formula 5 of 6
+  chosen by AUC, as trained: 30 clear pairs, mostly wrong at 1/2/3/5/7/10 expected purchases: 3/3/7/7/7/7 %; formula 2 of 2
+  chosen by AUC, recalibrated: 30 clear pairs, mostly wrong at 1/2/3/5/7/10 expected purchases: 0/0/0/0/3/7 %; formula 2 of 2
+  one campaign, 1 to 2 purchases: all pairs wrong 8.5 % right 36.5 % (own order: 0.0 / 45.0); affected pairs wrong 42.9 % right 10.7 %
+  one campaign, 3 to 10 purchases: all pairs wrong 7.7 % right 40.7 % (own order: 0.0 / 48.5); affected pairs wrong 21.0 % right 16.5 %
+  one campaign, 11 to 30 purchases: all pairs wrong 4.3 % right 52.2 % (own order: 0.0 / 56.5); affected pairs wrong 18.9 % right 8.8 %
+  one campaign, 31 to 100 purchases: all pairs wrong 4.8 % right 61.9 % (own order: 0.0 / 66.7); affected pairs wrong 10.9 % right 18.3 %
+  one campaign, over 100 purchases: all pairs wrong 5.2 % right 71.7 % (own order: 0.0 / 76.9); affected pairs wrong 11.7 % right 27.9 %
+  one campaign and day, 1 to 2 purchases: all pairs wrong 4.2 % right 26.6 % (own order: 2.7 / 28.1); affected pairs wrong 16.2 % right 5.2 %
+  one campaign and day, 3 to 10 purchases: all pairs wrong 2.1 % right 24.9 % (own order: 1.1 / 26.0); affected pairs wrong 6.9 % right 5.8 %
+  one campaign and day, 11 to 30 purchases: all pairs wrong 2.1 % right 38.5 % (own order: 0.8 / 39.8); affected pairs wrong 5.7 % right 7.2 %
+  one campaign and day, 31 to 100 purchases: all pairs wrong 2.1 % right 60.2 % (own order: 0.7 / 61.5); affected pairs wrong 5.3 % right 11.7 %
+  one campaign and day, over 100 purchases: all pairs wrong 2.9 % right 69.5 % (own order: 0.7 / 71.8); affected pairs wrong 6.5 % right 18.3 %

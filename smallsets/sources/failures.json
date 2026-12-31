@@ -1,0 +1,132 @@
+{
+ "sources": {
+  "nbi-TX.txt": "https://www.fhwa.dot.gov/bridge/nbi/2023/delimited/TX23.txt",
+  "nbi-OH.txt": "https://www.fhwa.dot.gov/bridge/nbi/2023/delimited/OH23.txt",
+  "nbi-IL.txt": "https://www.fhwa.dot.gov/bridge/nbi/2023/delimited/IL23.txt",
+  "jit.zip": "https://raw.githubusercontent.com/donaldjoe/Effort-Aware-and-Just-in-Time-Defect-Prediction-with-Neural-Network/HEAD/jit_dataset.zip",
+  "collisions-2023.csv": "https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-collision-2023.csv",
+  "water": "https://data.waterpointdata.org/resource/eqje-vguj"
+ },
+ "raw": {
+  "collisions-2023.csv": "0c01d4194b4e4c5e1b242a43c633bc30e22cf16e8becca698e63a37f71410cfa",
+  "jit.zip": "5871e267019ea2a146eee1b3c18245d5bb467c7788120673268421fafc848968",
+  "nbi-IL.txt": "6471c00e63fe7445c52fb847bc024ddc30e31c999e3c092765cc521781c4fdd1",
+  "nbi-OH.txt": "e44766285fa88907e834b911ecda1e6e5952164a128cbc4f1f41b60c676def51",
+  "nbi-TX.txt": "edfb58940eaca62daf3e880dbcd0410fb82325d3354258b890048ec82b87797f",
+  "wpdx-Liberia.csv": "7c9a656aad6d45bacbd0b5cedfb3de1ae760fc312b8b01ad3d7d3e9f70cbb8b0",
+  "wpdx-Nigeria.csv": "c371a98c234e83651412c766806b44decd045d8872997f1ffe0d2c7690986193",
+  "wpdx-Uganda.csv": "ce1ba4242b5c8d6f613a7c9234c0c3785012245efcaab837f332e6a75980c699"
+ },
+ "tables": [
+  {
+   "name": "bridges Texas",
+   "field": "bridges",
+   "file": "bridges-Texas.npz",
+   "rows": 56313,
+   "columns": 40,
+   "failed": 0.01257,
+   "blocks": 252,
+   "missing": 0.0001,
+   "sha256": "f989cb756a32f967c4a01647cfc7cb7b18c14538e0ea74cc749711727c2ab71d"
+  },
+  {
+   "name": "bridges Ohio",
+   "field": "bridges",
+   "file": "bridges-Ohio.npz",
+   "rows": 26960,
+   "columns": 40,
+   "failed": 0.0464,
+   "blocks": 88,
+   "missing": 0.0004,
+   "sha256": "5a27fb3d6288d19efb93f0bd9339114d790a2d2d1ada847267eb5745232b387c"
+  },
+  {
+   "name": "bridges Illinois",
+   "field": "bridges",
+   "file": "bridges-Illinois.npz",
+   "rows": 26873,
+   "columns": 40,
+   "failed": 0.09199,
+   "blocks": 102,
+   "missing": 0.0217,
+   "sha256": "5dbe91da52ffcaa82a4c403db37f134a17447233015a25aaf20685e11a54d634"
+  },
+  {
+   "name": "water Uganda",
+   "field": "water",
+   "file": "water-Uganda.npz",
+   "rows": 96244,
+   "columns": 21,
+   "failed": 0.17183,
+   "blocks": 135,
+   "missing": 0.0207,
+   "sha256": "8c3f7d860d2eff696bebd71aa8b099001ec3738259affcb322a514d5f9729cc6"
+  },
+  {
+   "name": "water Nigeria",
+   "field": "water",
+   "file": "water-Nigeria.npz",
+   "rows": 86681,
+   "columns": 20,
+   "failed": 0.38289,
+   "blocks": 753,
+   "missing": 0.0228,
+   "sha256": "99f17d57704a53373feea72f84686eeceb7fd0dcc6c5cb3e294214713f49e9b0"
+  },
+  {
+   "name": "water Liberia",
+   "field": "water",
+   "file": "water-Liberia.npz",
+   "rows": 28308,
+   "columns": 21,
+   "failed": 0.16578,
+   "blocks": 65,
+   "missing": 0.0344,
+   "sha256": "3529eafb195ca74eae4fda701674bb6b820695a21e6ab1cb3022283f8569beb9"
+  },
+  {
+   "name": "software Mozilla",
+   "field": "software",
+   "file": "software-Mozilla.npz",
+   "rows": 98275,
+   "columns": 13,
+   "failed": 0.05239,
+   "blocks": 200,
+   "missing": 0.0,
+   "sha256": "19f7226bdeac8f7ae31166953fc5bf12c3a0da354f13ef3dc2816bc535ae2d00"
+  },
+  {
+   "name": "software Eclipse Platform",
+   "field": "software",
+   "file": "software-Eclipse-Platform.npz",
+   "rows": 64250,
+   "columns": 13,
+   "failed": 0.14711,
+   "blocks": 200,
+   "missing": 0.0,
+   "sha256": "fb2cf79c1fbd806b73042a798939b01728869777c6cdd2df6cf033389f6ced3c"
+  },
+  {
+   "name": "software Eclipse JDT",
+   "field": "software",
+   "file": "software-Eclipse-JDT.npz",
+   "rows": 35386,
+   "columns": 13,
+   "failed": 0.14381,
+   "blocks": 200,
+   "missing": 0.0,
+   "sha256": "1d2fb57f31f4d873a140bae96704f85dbfa1a322bba6df279490f9b566414a31"
+  },
+  {
+   "name": "roads Great Britain",
+   "field": "roads",
+   "file": "roads-Great-Britain.npz",
+   "rows": 104258,
+   "columns": 20,
+   "failed": 0.23941,
+   "blocks": 351,
+   "missing": 0.0,
+   "sha256": "3a75534780a28d0d125585957d94612da9627e53d52b3226eb1f1ba03d613fec"
+  }
+ ]
+}

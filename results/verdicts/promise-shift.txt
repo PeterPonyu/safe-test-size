@@ -1,0 +1,10 @@
+shift: does the false winner promise the smaller loss? 26 places of testing, 786 clear pairs
+
+1. at least 90 % of affected pairs:     met   164 of 164
+2. at most 15 % of other clear pairs:   missed   111 of 622
+
+
+Beside the criteria
+  promise taken from the calibration rows at home: 157 of 164 affected, 91 of 622 others
+  models tuned for accuracy: 231 of 233 affected, 137 of 567 others
+  models tuned for defaults: 323 of 329 affected, 365 of 540 others

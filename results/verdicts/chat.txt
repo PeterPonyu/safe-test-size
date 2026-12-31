@@ -1,0 +1,7 @@
+chat: 348 clear pairs of 29 competitors; 25 affected, 0 of 379 after recalibration
+
+1. at least 5 % of clear pairs mostly wrong at one size up to 50:  met   6.0 % at 10, 2.9 % at 20, 0.0 % at 50
+2. size law within a factor of 2 for at least 80 % of them:  met   24 of 25
+3. the first rule holds without the most frequent false winner:  met   5.3 % at most, without Qwen/Qwen1.5-7B-Chat
+
+Wrongly winning, number of pairs: Qwen/Qwen1.5-7B-Chat 4, HuggingFaceH4/zephyr-7b-beta 3, Intel/neural-chat-7b-v3-1 2, upstage/SOLAR-10.7B-Instruct-v1.0 2, Qwen/Qwen1.5-14B-Chat 2, microsoft/Phi-3-mini-4k-instruct 2, allenai/tulu-2-dpo-70b 2, microsoft/Orca-2-13b 2, microsoft/Orca-2-7b 2, mistralai/Mistral-7B-Instruct-v0.2 1, meta-llama/Meta-Llama-3-8B-Instruct 1, stabilityai/stablelm-2-1_6b-chat 1, stabilityai/stablelm-2-zephyr-1_6b 1

@@ -1,0 +1,10 @@
+{
+ "what": "ForecastBench: every probability that language models and people gave for real events, with the outcomes",
+ "page": "https://www.forecastbench.org/datasets/",
+ "licence": "CC BY-SA 4.0",
+ "address": "https://www.forecastbench.org/assets/data/processed-forecast-sets/processed_forecast_sets.tar.gz",
+ "file": "processed_forecast_sets.tar.gz",
+ "version": "as of 22 December 2026, 08:28 UTC",
+ "size": 94951258,
+ "md5": "91091e3af19cc03d107c342a1d9d5800"
+}

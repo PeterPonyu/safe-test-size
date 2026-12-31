@@ -1,0 +1,192 @@
+{
+"what": "M4 forecasting competition: prediction intervals, series and later values",
+"address": "https://raw.githubusercontent.com/Mcompetitions/M4-methods/master/{file}",
+"listed_utc": "2026-12-22",
+"files": [
+[
+"Dataset/M4-info.csv",
+4335598,
+"d0986ff35cf03e736efdd6bf1ed46b74d9e52280"
+],
+[
+"Dataset/Test/Daily-test.csv",
+576459,
+"141594f92a932b99000c0566d94f0130ee3ec635"
+],
+[
+"Dataset/Test/Hourly-test.csv",
+132820,
+"34fa4fbedbba8263e12d52f321a01235c23404d3"
+],
+[
+"Dataset/Test/Monthly-test.csv",
+7942698,
+"c27ca44ca20b15a40da9e96ca1867f1fff7aeecb"
+],
+[
+"Dataset/Test/Quarterly-test.csv",
+1971754,
+"841cd91e32a95756e1d8a639997eafa448de9150"
+],
+[
+"Dataset/Test/Weekly-test.csv",
+44247,
+"36cdf6284b397ecef9a054838630f51ffdf5cc1f"
+],
+[
+"Dataset/Test/Yearly-test.csv",
+1486434,
+"b569724085746120559790ebe26ce05b83b698a1"
+],
+[
+"Dataset/Train/Daily-train.csv",
+95765153,
+"2393f4c26e7e002b3df8d173d83902ab26596928"
+],
+[
+"Dataset/Train/Hourly-train.csv",
+2347115,
+"8c30294d79ac2b2f4c71b2769b74057d86143fbf"
+],
+[
+"Dataset/Train/Monthly-train.csv",
+91655432,
+"d956904cd5991422f70598453571572f5e6ba7f3"
+],
+[
+"Dataset/Train/Quarterly-train.csv",
+38788547,
+"94ce474ab74463e3db3edb616b5948be6af5079c"
+],
+[
+"Dataset/Train/Weekly-train.csv",
+4015067,
+"8760c8b31bba7da2d2e495ccb06909267a4b900a"
+],
+[
+"Dataset/Train/Yearly-train.csv",
+25355736,
+"639f4aa455f07fe83776ba2459be782730b45ed6"
+],
+[
+"Prediction Intervals/PIs-009.rar",
+14385005,
+"05d76e7c61af4a8642c1bdb778990f153794fa48"
+],
+[
+"Prediction Intervals/PIs-024.rar",
+6798375,
+"bb9c373505f303db49c709d1769006e8ee3dd50e"
+],
+[
+"Prediction Intervals/PIs-030.rar",
+21322078,
+"5e31ff8060c1d8cd9f52396d258012d0cb9766c4"
+],
+[
+"Prediction Intervals/PIs-036.rar",
+14762630,
+"88d44685d66710c2a9eb91f4d78ce4907d845b26"
+],
+[
+"Prediction Intervals/PIs-069.rar",
+10617251,
+"e6656b105c0178a214ea541c7e89b839e2f359af"
+],
+[
+"Prediction Intervals/PIs-082.rar",
+20613446,
+"5cf94018bdb12db51b42a9972bc304367c05cd84"
+],
+[
+"Prediction Intervals/PIs-118.rar",
+12444782,
+"569dfc945113fdb9db736fe04ef57ffb984781a5"
+],
+[
+"Prediction Intervals/PIs-132.rar",
+11590749,
+"13ae831548dd0335fb7659260e6d6a177b878a0b"
+],
+[
+"Prediction Intervals/PIs-211.rar",
+23180096,
+"ec4a761d4771bf4b3ea494c4b2d8f731faa20201"
+],
+[
+"Prediction Intervals/PIs-218.rar",
+15248615,
+"d48be87e74082c51b48029c9933cbbec03bf6f6d"
+],
+[
+"Prediction Intervals/PIs-227.rar",
+21493799,
+"3d3a28c2b9ae6e11671c497e5dc46371d2ef9a8c"
+],
+[
+"Prediction Intervals/PIs-238.rar",
+15202620,
+"dd16e2b35cb09042d281ef0010c31230f1e73281"
+],
+[
+"Prediction Intervals/PIs-239.rar",
+15318322,
+"b4f60217ca43b3b5a52e5c5158e57ecc2e21f5ba"
+],
+[
+"Prediction Intervals/PIs-244.rar",
+21743376,
+"2b1e9274f51602ab25e0c4d82942ac0a5f9caafe"
+],
+[
+"Prediction Intervals/PIs-245.rar",
+20480368,
+"c07dfeef6336d21b057523357c7be75fc0de2d97"
+],
+[
+"Prediction Intervals/PIs-251.rar",
+21917513,
+"d09139fb9b20b6790f5382eec241917c3bdc1d35"
+],
+[
+"Prediction Intervals/PIs-252.rar",
+14391496,
+"c56a06f4770a525a8f91558c51c93d7f5c9712ce"
+],
+[
+"Prediction Intervals/PIs-253.rar",
+11615766,
+"e94f5c53a60b721ef6d5f96089a6f267cc2d139a"
+],
+[
+"Prediction Intervals/PIs-255.rar",
+14353743,
+"7b45d00ac847d891dc0e75f9a6bdc1b2fc608f01"
+],
+[
+"Prediction Intervals/PIs-256.rar",
+14385189,
+"a97da8132dd651752d7494388d75a7aafae33587"
+],
+[
+"Prediction Intervals/PIs-ARIMA.rar",
+21859220,
+"4d9ae355185a21b65f4d5080ad9a87c749fd7799"
+],
+[
+"Prediction Intervals/PIs-ETS.rar",
+22009521,
+"adf301ad73c0f368a5cd5d3f9c6b59c6dd2d2434"
+],
+[
+"Prediction Intervals/PIs-Naive.rar",
+22094571,
+"fd02227b19435b9e33334b73cb995597aa5c61e8"
+],
+[
+"Prediction Intervals/Submission Info.xlsx",
+15020,
+"02e1a9e6bee856dc4689c527c930c2d0c7981bef"
+]
+]
+}

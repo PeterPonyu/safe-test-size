@@ -1,0 +1,645 @@
+{
+ "statements": {
+  "1 size": true,
+  "2 count": true,
+  "3 plans": true,
+  "4 bound": true,
+  "5 tie": true,
+  "6 borrowed": true,
+  "7 three mistakes": true
+ },
+ "clear": 294,
+ "demanding": 39,
+ "within": 39,
+ "middle_mistakes": 5.5922209172269,
+ "middle_examples": 56.21106771450658,
+ "left": 0,
+ "plans": {
+  "bridges Illinois": {
+   "own rate": 0.09,
+   "tenth failure, own": 11.678,
+   "tenth failure, rare": 13.703,
+   "200 units, own": 7.862,
+   "200 units, rare": 77.465
+  },
+  "bridges Ohio": {
+   "own rate": 0.046,
+   "tenth failure, own": 9.475,
+   "tenth failure, rare": 11.938,
+   "200 units, own": 10.034,
+   "200 units, rare": 60.876
+  },
+  "bridges Texas": {
+   "own rate": 0.012,
+   "tenth failure, own": 5.364,
+   "tenth failure, rare": 9.3,
+   "200 units, own": 22.265,
+   "200 units, rare": 80.614
+  },
+  "drives Backblaze": {
+   "own rate": 0.003,
+   "tenth failure, own": 3.375,
+   "tenth failure, rare": 5.375,
+   "200 units, own": 63.225,
+   "200 units, rare": 79.45
+  },
+  "roads Great Britain": {
+   "own rate": 0.241,
+   "tenth failure, own": 35.058,
+   "tenth failure, rare": 37.143,
+   "200 units, own": 20.986,
+   "200 units, rare": 81.009
+  },
+  "software Eclipse JDT": {
+   "own rate": 0.144,
+   "tenth failure, own": 20.49,
+   "tenth failure, rare": 16.904,
+   "200 units, own": 10.471,
+   "200 units, rare": 61.238
+  },
+  "software Eclipse Platform": {
+   "own rate": 0.147,
+   "tenth failure, own": 15.234,
+   "tenth failure, rare": 15.604,
+   "200 units, own": 7.138,
+   "200 units, rare": 78.355
+  },
+  "software Mozilla": {
+   "own rate": 0.051,
+   "tenth failure, own": 14.367,
+   "tenth failure, rare": 9.552,
+   "200 units, own": 14.252,
+   "200 units, rare": 65.87
+  },
+  "water Liberia": {
+   "own rate": 0.166,
+   "tenth failure, own": 19.343,
+   "tenth failure, rare": 23.47,
+   "200 units, own": 9.701,
+   "200 units, rare": 69.336
+  },
+  "water Nigeria": {
+   "own rate": 0.381,
+   "tenth failure, own": 22.119,
+   "tenth failure, rare": 19.808,
+   "200 units, own": 7.323,
+   "200 units, rare": 72.216
+  },
+  "water Uganda": {
+   "own rate": 0.17,
+   "tenth failure, own": 19.495,
+   "tenth failure, rare": 21.927,
+   "200 units, own": 9.575,
+   "200 units, rare": 71.277
+  }
+ },
+ "tests": {
+  "t-test": {
+   "wrong": [
+    2.3692307692307693,
+    4.946923076923077,
+    7.985897435897436
+   ],
+   "right": [
+    1.1948717948717948,
+    1.2466666666666666,
+    2.3243589743589745
+   ]
+  },
+  "borrowed shape": {
+   "wrong": [
+    0.7458974358974358,
+    0.6461538461538462,
+    0.513076923076923
+   ],
+   "right": [
+    7.632051282051282,
+    8.263846153846155,
+    9.03794871794872
+   ]
+  },
+  "tie": {
+   "wrong": [
+    1.143076923076923,
+    1.304871794871795,
+    1.0851282051282052
+   ],
+   "right": [
+    2.8156410256410256,
+    4.151282051282052,
+    6.299230769230769
+   ]
+  }
+ },
+ "three": {
+  "0": [
+   2.4150897435897436,
+   4.9572692307692305,
+   7.9436794871794865
+  ],
+  "3": [
+   0.1658076923076923,
+   0.5259230769230769,
+   0.7318205128205129
+  ]
+ },
+ "bound": {
+  "pairs": 294,
+  "comparisons": 2058,
+  "broken": 0,
+  "exponent": {
+   "0.05": 0.004240099126521555,
+   "0.25": 0.016005849867597226,
+   "0.5": 0.05226320750207465,
+   "0.75": 0.10017342537218141,
+   "0.95": 0.23792044139883714
+  },
+  "root": 0.7811313264393063,
+  "k": [
+   1,
+   2,
+   3,
+   5,
+   10,
+   20,
+   30
+  ],
+  "ever": [
+   0.6353945578231291,
+   0.5532712585034013,
+   0.4951700680272108,
+   0.41458843537414963,
+   0.29888010204081633,
+   0.1856624149659864,
+   0.1148171768707483
+  ],
+  "top": [
+   0.929610234664375,
+   0.8689387182217309,
+   0.8161691449511673,
+   0.7289625268264097,
+   0.5792896748414765,
+   0.4163463775262683,
+   0.3273339973880296
+  ],
+  "leads": [
+   0.3487125850340136,
+   0.3066471088435374,
+   0.2759124149659864,
+   0.2336581632653061,
+   0.1730348639455782,
+   0.11699234693877548,
+   0.08841326530612244
+  ],
+  "share": [
+   0.6834321149698476,
+   0.6170386183681678,
+   0.5734339958400149,
+   0.5140599885911246,
+   0.43098067943031276,
+   0.3311093351958848,
+   0.21791840421102704
+  ]
+ },
+ "tables": {
+  "bridges Illinois": {
+   "clear": 29,
+   "demanding": 3,
+   "within": 3
+  },
+  "bridges Ohio": {
+   "clear": 28,
+   "demanding": 6,
+   "within": 6
+  },
+  "bridges Texas": {
+   "clear": 23,
+   "demanding": 10,
+   "within": 10
+  },
+  "drives Backblaze": {
+   "clear": 1,
+   "demanding": 1,
+   "within": 1
+  },
+  "roads Great Britain": {
+   "clear": 28,
+   "demanding": 6,
+   "within": 6
+  },
+  "software Eclipse JDT": {
+   "clear": 34,
+   "demanding": 3,
+   "within": 3
+  },
+  "software Eclipse Platform": {
+   "clear": 33,
+   "demanding": 3,
+   "within": 3
+  },
+  "software Mozilla": {
+   "clear": 28,
+   "demanding": 2,
+   "within": 2
+  },
+  "water Liberia": {
+   "clear": 25,
+   "demanding": 1,
+   "within": 1
+  },
+  "water Nigeria": {
+   "clear": 33,
+   "demanding": 2,
+   "within": 2
+  },
+  "water Uganda": {
+   "clear": 32,
+   "demanding": 2,
+   "within": 2
+  }
+ },
+ "failed": {
+  "bridges Texas": 0.01257,
+  "bridges Ohio": 0.0464,
+  "bridges Illinois": 0.09199,
+  "water Uganda": 0.17183,
+  "water Nigeria": 0.38289,
+  "water Liberia": 0.16578,
+  "software Mozilla": 0.05239,
+  "software Eclipse Platform": 0.14711,
+  "software Eclipse JDT": 0.14381,
+  "roads Great Britain": 0.23941,
+  "drives Backblaze": 0.00339
+ },
+ "3 in other studies": {
+  "census": {
+   "holds": true,
+   "tables": 13,
+   "each": {
+    "coverage-ca": {
+     "own rate": 0.37,
+     "tenth failure, own": 23.83,
+     "tenth failure, rare": 19.64,
+     "200 units, own": 6.4,
+     "200 units, rare": 68.77
+    },
+    "coverage-ny": {
+     "own rate": 0.4,
+     "tenth failure, own": 24.02,
+     "tenth failure, rare": 17.67,
+     "200 units, own": 6.59,
+     "200 units, rare": 63.83
+    },
+    "coverage-tx": {
+     "own rate": 0.18,
+     "tenth failure, own": 18.11,
+     "tenth failure, rare": 14.47,
+     "200 units, own": 7.96,
+     "200 units, rare": 70.11
+    },
+    "employment-ca": {
+     "own rate": 0.46,
+     "tenth failure, own": 21.01,
+     "tenth failure, rare": 15.89,
+     "200 units, own": 7.16,
+     "200 units, rare": 59.88
+    },
+    "employment-ny": {
+     "own rate": 0.46,
+     "tenth failure, own": 22.22,
+     "tenth failure, rare": 16.17,
+     "200 units, own": 7.16,
+     "200 units, rare": 59.22
+    },
+    "employment-tx": {
+     "own rate": 0.46,
+     "tenth failure, own": 21.0,
+     "tenth failure, rare": 13.91,
+     "200 units, own": 6.82,
+     "200 units, rare": 56.64
+    },
+    "income-ca": {
+     "own rate": 0.41,
+     "tenth failure, own": 22.61,
+     "tenth failure, rare": 20.0,
+     "200 units, own": 7.57,
+     "200 units, rare": 57.32
+    },
+    "mobility-ca": {
+     "own rate": 0.77,
+     "tenth failure, own": 35.41,
+     "tenth failure, rare": 13.85,
+     "200 units, own": 7.92,
+     "200 units, rare": 52.52
+    },
+    "mobility-ny": {
+     "own rate": 0.78,
+     "tenth failure, own": 31.78,
+     "tenth failure, rare": 21.48,
+     "200 units, own": 8.98,
+     "200 units, rare": 55.04
+    },
+    "mobility-tx": {
+     "own rate": 0.73,
+     "tenth failure, own": 35.69,
+     "tenth failure, rare": 24.16,
+     "200 units, own": 12.57,
+     "200 units, rare": 44.41
+    },
+    "travel-ca": {
+     "own rate": 0.49,
+     "tenth failure, own": 24.24,
+     "tenth failure, rare": 18.73,
+     "200 units, own": 5.4,
+     "200 units, rare": 48.12
+    },
+    "travel-ny": {
+     "own rate": 0.54,
+     "tenth failure, own": 25.0,
+     "tenth failure, rare": 10.25,
+     "200 units, own": 7.93,
+     "200 units, rare": 51.33
+    },
+    "travel-tx": {
+     "own rate": 0.43,
+     "tenth failure, own": 27.2,
+     "tenth failure, rare": 26.28,
+     "200 units, own": 7.31,
+     "200 units, rare": 53.58
+    }
+   }
+  },
+  "tables": {
+   "holds": false,
+   "tables": 38,
+   "each": {
+    "APSFailure": {
+     "own rate": 0.02,
+     "tenth failure, own": 7.15,
+     "tenth failure, rare": 3.55,
+     "200 units, own": 17.41,
+     "200 units, rare": 55.98
+    },
+    "Airlines_DepDelay_1M": {
+     "own rate": 0.41,
+     "tenth failure, own": 38.76,
+     "tenth failure, rare": 39.99,
+     "200 units, own": 23.32,
+     "200 units, rare": 64.58
+    },
+    "Allstate_Claims_Severity": {
+     "own rate": 0.5,
+     "tenth failure, own": 17.69,
+     "tenth failure, rare": 12.08,
+     "200 units, own": 3.62,
+     "200 units, rare": 70.17
+    },
+    "Amazon_employee_access": {
+     "own rate": 0.06,
+     "tenth failure, own": 17.31,
+     "tenth failure, rare": 13.69,
+     "200 units, own": 15.98,
+     "200 units, rare": 72.76
+    },
+    "Click_prediction_small": {
+     "own rate": 0.17,
+     "tenth failure, own": 29.59,
+     "tenth failure, rare": 34.29,
+     "200 units, own": 17.73,
+     "200 units, rare": 73.81
+    },
+    "Diabetes130US": {
+     "own rate": 0.54,
+     "tenth failure, own": 31.81,
+     "tenth failure, rare": 28.5,
+     "200 units, own": 10.63,
+     "200 units, rare": 61.36
+    },
+    "Higgs": {
+     "own rate": 0.47,
+     "tenth failure, own": 21.66,
+     "tenth failure, rare": 17.28,
+     "200 units, own": 5.55,
+     "200 units, rare": 65.68
+    },
+    "KDDCup99": {
+     "own rate": 0.57,
+     "tenth failure, own": 1.27,
+     "tenth failure, rare": 2.64,
+     "200 units, own": 3.85,
+     "200 units, rare": 4.35
+    },
+    "MiniBooNE": {
+     "own rate": 0.28,
+     "tenth failure, own": 10.02,
+     "tenth failure, rare": 4.75,
+     "200 units, own": 2.86,
+     "200 units, rare": 53.04
+    },
+    "SGEMM_GPU_kernel_performance": {
+     "own rate": 0.5,
+     "tenth failure, own": 10.88,
+     "tenth failure, rare": 12.06,
+     "200 units, own": 1.75,
+     "200 units, rare": 35.46
+    },
+    "airlines": {
+     "own rate": 0.44,
+     "tenth failure, own": 30.35,
+     "tenth failure, rare": 26.71,
+     "200 units, own": 11.43,
+     "200 units, rare": 54.42
+    },
+    "bank-marketing": {
+     "own rate": 0.12,
+     "tenth failure, own": 12.33,
+     "tenth failure, rare": 6.58,
+     "200 units, own": 7.5,
+     "200 units, rare": 45.69
+    },
+    "connect-4": {
+     "own rate": 0.66,
+     "tenth failure, own": 16.05,
+     "tenth failure, rare": 3.36,
+     "200 units, own": 2.14,
+     "200 units, rare": 64.84
+    },
+    "covertype": {
+     "own rate": 0.49,
+     "tenth failure, own": 14.76,
+     "tenth failure, rare": 7.65,
+     "200 units, own": 2.83,
+     "200 units, rare": 55.58
+    },
+    "delays_zurich_transport": {
+     "own rate": 0.5,
+     "tenth failure, own": 40.58,
+     "tenth failure, rare": 39.01,
+     "200 units, own": 23.8,
+     "200 units, rare": 69.91
+    },
+    "diamonds": {
+     "own rate": 0.5,
+     "tenth failure, own": 14.68,
+     "tenth failure, rare": 8.33,
+     "200 units, own": 4.1,
+     "200 units, rare": 49.33
+    },
+    "dionis": {
+     "own rate": 0.01,
+     "tenth failure, own": 2.19,
+     "tenth failure, rare": 1.13,
+     "200 units, own": 7.43,
+     "200 units, rare": 21.9
+    },
+    "electricity": {
+     "own rate": 0.43,
+     "tenth failure, own": 12.14,
+     "tenth failure, rare": 8.41,
+     "200 units, own": 2.48,
+     "200 units, rare": 56.34
+    },
+    "house_16H": {
+     "own rate": 0.49,
+     "tenth failure, own": 15.99,
+     "tenth failure, rare": 2.65,
+     "200 units, own": 3.97,
+     "200 units, rare": 45.56
+    },
+    "house_sales": {
+     "own rate": 0.5,
+     "tenth failure, own": 14.74,
+     "tenth failure, rare": 5.59,
+     "200 units, own": 4.36,
+     "200 units, rare": 39.62
+    },
+    "houses": {
+     "own rate": 0.5,
+     "tenth failure, own": 13.76,
+     "tenth failure, rare": 4.16,
+     "200 units, own": 1.86,
+     "200 units, rare": 44.64
+    },
+    "jannis": {
+     "own rate": 0.46,
+     "tenth failure, own": 17.43,
+     "tenth failure, rare": 10.24,
+     "200 units, own": 3.72,
+     "200 units, rare": 58.46
+    },
+    "jungle_chess_2pcs_raw_endgame_complete": {
+     "own rate": 0.51,
+     "tenth failure, own": 12.7,
+     "tenth failure, rare": 3.43,
+     "200 units, own": 2.35,
+     "200 units, rare": 44.29
+    },
+    "kick": {
+     "own rate": 0.12,
+     "tenth failure, own": 18.29,
+     "tenth failure, rare": 13.88,
+     "200 units, own": 10.95,
+     "200 units, rare": 70.45
+    },
+    "letter": {
+     "own rate": 0.04,
+     "tenth failure, own": 2.42,
+     "tenth failure, rare": 1.68,
+     "200 units, own": 3.34,
+     "200 units, rare": 32.9
+    },
+    "medical_charges": {
+     "own rate": 0.5,
+     "tenth failure, own": 15.66,
+     "tenth failure, rare": 8.42,
+     "200 units, own": 5.09,
+     "200 units, rare": 47.16
+    },
+    "nomao": {
+     "own rate": 0.28,
+     "tenth failure, own": 13.11,
+     "tenth failure, rare": 5.42,
+     "200 units, own": 4.96,
+     "200 units, rare": 42.96
+    },
+    "numerai28.6": {
+     "own rate": 0.49,
+     "tenth failure, own": 42.73,
+     "tenth failure, rare": 39.52,
+     "200 units, own": 27.3,
+     "200 units, rare": 7.86
+    },
+    "nyc-taxi-green-dec-2016": {
+     "own rate": 0.49,
+     "tenth failure, own": 10.61,
+     "tenth failure, rare": 4.67,
+     "200 units, own": 1.36,
+     "200 units, rare": 41.22
+    },
+    "okcupid-stem": {
+     "own rate": 0.72,
+     "tenth failure, own": 28.62,
+     "tenth failure, rare": 23.81,
+     "200 units, own": 5.82,
+     "200 units, rare": 80.83
+    },
+    "particulate-matter-ukair-2017": {
+     "own rate": 0.5,
+     "tenth failure, own": 21.06,
+     "tenth failure, rare": 12.86,
+     "200 units, own": 5.48,
+     "200 units, rare": 67.22
+    },
+    "porto-seguro": {
+     "own rate": 0.04,
+     "tenth failure, own": 17.67,
+     "tenth failure, rare": 35.54,
+     "200 units, own": 23.6,
+     "200 units, rare": 53.99
+    },
+    "road-safety": {
+     "own rate": 0.5,
+     "tenth failure, own": 16.07,
+     "tenth failure, rare": 13.75,
+     "200 units, own": 2.01,
+     "200 units, rare": 64.58
+    },
+    "seattlecrime6": {
+     "own rate": 0.45,
+     "tenth failure, own": 27.58,
+     "tenth failure, rare": 26.18,
+     "200 units, own": 8.78,
+     "200 units, rare": 66.11
+    },
+    "sf-police-incidents": {
+     "own rate": 0.12,
+     "tenth failure, own": 33.82,
+     "tenth failure, rare": 38.86,
+     "200 units, own": 27.66,
+     "200 units, rare": 60.99
+    },
+    "shuttle": {
+     "own rate": 0.79,
+     "tenth failure, own": 11.41,
+     "tenth failure, rare": 2.84,
+     "200 units, own": 7.74,
+     "200 units, rare": 12.65
+    },
+    "superconduct": {
+     "own rate": 0.5,
+     "tenth failure, own": 13.35,
+     "tenth failure, rare": 4.25,
+     "200 units, own": 1.68,
+     "200 units, rare": 38.54
+    },
+    "volkert": {
+     "own rate": 0.22,
+     "tenth failure, own": 15.55,
+     "tenth failure, rare": 7.4,
+     "200 units, own": 8.22,
+     "200 units, rare": 42.12
+    }
+   }
+  }
+ }
+}

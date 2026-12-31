@@ -1,0 +1,3 @@
+#!/bin/bash
+# The engine's one entrance: ./run list | plan X | go X | score X | size losses.csv
+cd "$(dirname "$(readlink -f "$0")")" && exec "${PYTHON:-python3}" -W ignore -m smallsets "$@"

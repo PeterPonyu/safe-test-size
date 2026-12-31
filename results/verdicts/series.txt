@@ -1,0 +1,7 @@
+series: 53 clear pairs of 14 competitors; 6 affected, 5 of 73 after recalibration
+
+1. at least 5 % of clear pairs mostly wrong at one size up to 50:  met   11.3 % at 10, 11.3 % at 20, 3.8 % at 50
+2. size law within a factor of 2 for at least 80 % of them:  met   6 of 6
+3. the first rule holds without the most frequent false winner:  met   11.4 % at most, without entry 036
+
+Wrongly winning, number of pairs: entry 036 1, entry 082 1, entry 132 1, entry 251 1, ARIMA 1, ETS 1

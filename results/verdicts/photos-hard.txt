@@ -1,0 +1,10 @@
+photos-hard: 1636 clear pairs of 60 competitors; 1 affected, 0 of 1622 after recalibration
+
+1. at least 5 % of clear pairs mostly wrong at one size up to 50:  missed   0.1 % at 10, 0.0 % at 20, 0.0 % at 50
+2. size law within a factor of 2 for at least 80 % of them:  met   1 of 1
+3. the first rule holds without the most frequent false winner:  missed   0.0 % at most, without resnet50.ram_in1k
+
+Wrongly winning, number of pairs: resnet50.ram_in1k 1
+
+affected pairs at 10, 20, 50 photographs: ordinary 13.2 %, 3.5 %, 0.1 % | hard 0.1 %, 0.0 %, 0.0 %
+at least twice as many on the hard photographs: missed

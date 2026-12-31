@@ -1,0 +1,28 @@
+flu-new: 350 clear comparisons, 0 upside down in the 159 test sets that exist
+
+met     2. fewer than 2 % of the clear comparisons are upside down:  0.0 %
+
+Beside the criteria
+  official     t-test                       p < 0.05: 0.0 % upside down, wrong in 0.9 % of sets, right in 52.2 %; p < 0.005: 0.3 % upside down, wrong in 0.2 % of sets, right in 31.6 %
+  official     mirror                       p < 0.05: 0.0 % upside down, wrong in 0.8 % of sets, right in 54.9 %; p < 0.005: 0.0 % upside down, wrong in 0.2 % of sets, right in 38.6 %
+  official     Diebold-Mariano              p < 0.05: 0.3 % upside down, wrong in 0.7 % of sets, right in 42.1 %; p < 0.005: 0.3 % upside down, wrong in 0.1 % of sets, right in 18.6 %
+  official     mirror, Diebold-Mariano      p < 0.05: 0.0 % upside down, wrong in 0.3 % of sets, right in 46.9 %; p < 0.005: 0.0 % upside down, wrong in 0.1 % of sets, right in 31.0 %
+  official     borrowed from other seasons  p < 0.05: 0.0 % upside down, wrong in 0.1 % of sets, right in 30.8 %; p < 0.005: 0.0 % upside down, wrong in 0.0 % of sets, right in 0.0 %
+  official     mean alone                   p < 0.05: 0.0 % upside down, wrong in 11.9 % of sets, right in 88.1 %; p < 0.005: 0.0 % upside down, wrong in 11.9 % of sets, right in 88.1 %
+  official     mirror, mean alone           p < 0.05: 0.0 % upside down, wrong in 12.4 % of sets, right in 87.6 %; p < 0.005: 0.0 % upside down, wrong in 12.4 % of sets, right in 87.6 %
+  per 100,000  t-test                       p < 0.05: 0.3 % upside down, wrong in 0.7 % of sets, right in 33.4 %; p < 0.005: 0.0 % upside down, wrong in 0.1 % of sets, right in 8.3 %
+  per 100,000  mirror                       p < 0.05: 0.0 % upside down, wrong in 0.3 % of sets, right in 49.0 %; p < 0.005: 0.0 % upside down, wrong in 0.0 % of sets, right in 35.6 %
+  per 100,000  Diebold-Mariano              p < 0.05: 0.3 % upside down, wrong in 0.3 % of sets, right in 20.0 %; p < 0.005: 0.0 % upside down, wrong in 0.0 % of sets, right in 3.3 %
+  per 100,000  mirror, Diebold-Mariano      p < 0.05: 0.0 % upside down, wrong in 0.0 % of sets, right in 46.5 %; p < 0.005: 0.0 % upside down, wrong in 0.0 % of sets, right in 33.1 %
+  per 100,000  borrowed from other seasons  p < 0.05: 0.0 % upside down, wrong in 0.0 % of sets, right in 29.7 %; p < 0.005: 0.0 % upside down, wrong in 0.0 % of sets, right in 0.0 %
+  per 100,000  mean alone                   p < 0.05: 0.0 % upside down, wrong in 13.9 % of sets, right in 86.1 %; p < 0.005: 0.0 % upside down, wrong in 13.9 % of sets, right in 86.1 %
+  per 100,000  mirror, mean alone           p < 0.05: 0.0 % upside down, wrong in 15.7 % of sets, right in 84.3 %; p < 0.005: 0.0 % upside down, wrong in 15.7 % of sets, right in 84.3 %
+  log score    t-test                       p < 0.05: 0.3 % upside down, wrong in 0.9 % of sets, right in 51.3 %; p < 0.005: 0.0 % upside down, wrong in 0.2 % of sets, right in 27.5 %
+  log score    mirror                       p < 0.05: 0.0 % upside down, wrong in 0.7 % of sets, right in 53.8 %; p < 0.005: 0.0 % upside down, wrong in 0.2 % of sets, right in 37.9 %
+  log score    Diebold-Mariano              p < 0.05: 0.6 % upside down, wrong in 0.7 % of sets, right in 42.9 %; p < 0.005: 0.0 % upside down, wrong in 0.2 % of sets, right in 17.9 %
+  log score    mirror, Diebold-Mariano      p < 0.05: 0.0 % upside down, wrong in 0.3 % of sets, right in 48.8 %; p < 0.005: 0.0 % upside down, wrong in 0.1 % of sets, right in 33.7 %
+  log score    borrowed from other seasons  p < 0.05: 0.0 % upside down, wrong in 0.1 % of sets, right in 36.2 %; p < 0.005: 0.0 % upside down, wrong in 0.0 % of sets, right in 0.0 %
+  log score    mean alone                   p < 0.05: 0.0 % upside down, wrong in 10.7 % of sets, right in 89.3 %; p < 0.005: 0.0 % upside down, wrong in 10.7 % of sets, right in 89.3 %
+  log score    mirror, mean alone           p < 0.05: 0.0 % upside down, wrong in 12.1 % of sets, right in 87.9 %; p < 0.005: 0.0 % upside down, wrong in 12.1 % of sets, right in 87.9 %
+  random sets: mostly wrong at 10 / 20 / 50 weeks: 1.7 / 0.5 / 0.0 %; size formula within a factor of two for 6 of 6
+  by horizon: 0: 0 of 91, 1: 0 of 93, 2: 0 of 86, 3: 0 of 80

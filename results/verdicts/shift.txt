@@ -1,0 +1,52 @@
+shift: 26 data sets, 786 clear pairs of ordinary models tuned for log loss (22 more were clear over rows but not over areas)
+
+                                bad_10  bad_20  bad_50  pairs  cases
+data                                                                
+coverage-ca in coverage-ny        18.2    15.2     9.1     33      6
+coverage-ca in coverage-tx        24.2    18.2     9.1     33      8
+coverage-ny in coverage-ca        18.8    12.5     3.1     32      6
+coverage-ny in coverage-tx         9.1     3.0     0.0     33      3
+coverage-tx in coverage-ca        75.9    44.8     6.9     29     22
+coverage-tx in coverage-ny        51.9    25.9     3.7     27     14
+employment-ca in employment-ny     8.8     8.8     5.9     34      3
+employment-ca in employment-tx    15.2    12.1     6.1     33      5
+employment-ny in employment-ca     9.1     6.1     6.1     33      3
+employment-ny in employment-tx     3.2     9.7     6.5     31      3
+employment-tx in employment-ca     2.9     2.9     2.9     35      1
+employment-tx in employment-ny     2.9     2.9     2.9     34      1
+income-ca in income-ny            15.2    12.1     3.0     33      5
+income-ca in income-tx            21.2    15.2     6.1     33      7
+mobility-ca in mobility-ny        34.8    30.4    26.1     23      8
+mobility-ca in mobility-tx        48.3    34.5    10.3     29     14
+mobility-ny in mobility-ca        11.5     7.7     7.7     26      3
+mobility-ny in mobility-tx        12.9    12.9    12.9     31      5
+mobility-tx in mobility-ca        12.0     8.0     0.0     25      3
+mobility-tx in mobility-ny        13.0    13.0     0.0     23      3
+travel-ca in travel-ny            25.0    21.9    12.5     32      8
+travel-ca in travel-tx            50.0    30.8     3.8     26     13
+travel-ny in travel-ca            14.7     0.0     0.0     34      5
+travel-ny in travel-tx            19.2     0.0     0.0     26      5
+travel-tx in travel-ca            32.0    28.0     4.0     25      8
+travel-tx in travel-ny             6.1     3.0     0.0     33      2 
+
+1. at least 5 % of clear pairs mostly wrong at one size up to 50:  met   21.4 % at 10, 14.6 % at 20, 5.7 % at 50
+2. size law within a factor of 2 for at least 80 % of cases:   met   164 of 164, median ratio 0.95
+
+Beside the criteria
+  log loss  as trained    786 clear pairs, 164 cases; mostly wrong at 10/20/50: 21.4 / 14.6 / 5.7 %; law 164 of 164; wrongly winning: {'neural net': np.int64(71), 'decision tree': np.int64(40), 'nearest neighbours': np.int64(22), 'boosting': np.int64(12), 'naive Bayes': np.int64(9), 'random forest': np.int64(5), 'logistic regression': np.int64(4), 'extra trees': np.int64(1)}
+  log loss  recalibrated  734 clear pairs,  52 cases; mostly wrong at 10/20/50: 8.4 / 5.7 / 1.5 %; law 52 of 52; wrongly winning: {'neural net': np.int64(16), 'random forest': np.int64(10), 'boosting': np.int64(7), 'decision tree': np.int64(6), 'nearest neighbours': np.int64(5), 'naive Bayes': np.int64(4), 'extra trees': np.int64(3), 'base rate': np.int64(1)}
+  accuracy  as trained    800 clear pairs, 233 cases; mostly wrong at 10/20/50: 29.2 / 21.8 / 8.6 %; law 232 of 233; wrongly winning: {'neural net': np.int64(53), 'naive Bayes': np.int64(45), 'decision tree': np.int64(45), 'nearest neighbours': np.int64(34), 'extra trees': np.int64(21), 'random forest': np.int64(15), 'boosting': np.int64(10), 'logistic regression': np.int64(10)}
+  accuracy  recalibrated  740 clear pairs,  52 cases; mostly wrong at 10/20/50: 8.0 / 5.9 / 2.3 %; law 52 of 52; wrongly winning: {'neural net': np.int64(10), 'boosting': np.int64(8), 'naive Bayes': np.int64(8), 'nearest neighbours': np.int64(7), 'extra trees': np.int64(6), 'random forest': np.int64(6), 'decision tree': np.int64(3), 'logistic regression': np.int64(3), 'base rate': np.int64(1)}
+  defaults  as trained    869 clear pairs, 329 cases; mostly wrong at 10/20/50: 37.1 / 25.0 / 9.9 %; law 312 of 329; wrongly winning: {'nearest neighbours': np.int64(94), 'neural net': np.int64(94), 'naive Bayes': np.int64(46), 'extra trees': np.int64(40), 'decision tree': np.int64(23), 'random forest': np.int64(16), 'boosting': np.int64(13), 'logistic regression': np.int64(3)}
+  defaults  recalibrated  801 clear pairs,  66 cases; mostly wrong at 10/20/50: 9.1 / 5.7 / 2.8 %; law 66 of 66; wrongly winning: {'neural net': np.int64(18), 'naive Bayes': np.int64(10), 'random forest': np.int64(9), 'decision tree': np.int64(8), 'base rate': np.int64(7), 'logistic regression': np.int64(7), 'nearest neighbours': np.int64(4), 'boosting': np.int64(3)}
+
+  leaving one model family out (tuned for log loss, as trained):
+    without base rate            mostly wrong at 10/20/50: 25.7 / 17.6 / 6.7 %; 152 cases; law 152 of 152
+    without boosting             mostly wrong at 10/20/50: 21.8 / 14.2 / 6.3 %; 132 cases; law 132 of 132
+    without decision tree        mostly wrong at 10/20/50: 20.1 / 14.1 / 5.3 %; 118 cases; law 118 of 118
+    without extra trees          mostly wrong at 10/20/50: 19.7 / 13.0 / 5.0 %; 119 cases; law 119 of 119
+    without logistic regression  mostly wrong at 10/20/50: 22.3 / 15.8 / 6.4 %; 134 cases; law 134 of 134
+    without naive Bayes          mostly wrong at 10/20/50: 24.6 / 16.8 / 7.2 %; 147 cases; law 147 of 147
+    without nearest neighbours   mostly wrong at 10/20/50: 22.1 / 15.7 / 7.1 %; 131 cases; law 131 of 131
+    without neural net           mostly wrong at 10/20/50: 15.9 / 10.0 / 2.4 %; 91 cases; law 91 of 91
+    without random forest        mostly wrong at 10/20/50: 20.2 / 14.3 / 5.3 %; 124 cases; law 124 of 124

@@ -1,0 +1,12 @@
+{
+ "what": "FluSight Network: weekly log scores of every component model, region and target, seasons 2010/11 and later (CC BY-NC-SA 4.0)",
+ "address": "https://raw.githubusercontent.com/FluSightNetwork/cdc-flusight-ensemble/df7d0ed7d538e6c2b7bc719e42d4a48a3bd5f808/scores/{file}",
+ "listed_utc": "2026-12-23",
+ "files": [
+  [
+   "scores.csv",
+   70859377,
+   "734da4540b40c65d447306ca1ade3ffdf4a38773"
+  ]
+ ]
+}

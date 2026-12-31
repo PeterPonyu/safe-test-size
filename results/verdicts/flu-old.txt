@@ -1,0 +1,29 @@
+flu-old: 1386 clear comparisons, 23 upside down in the 77 test sets that exist
+
+missed  1a. at least 5 % of the clear comparisons are upside down:  1.6 %
+met     1b. at least half of these are mostly wrong in random sets of 28 weeks as well:  14 of 23; of the others 5 of 1363
+missed  1c. 1a holds without the model that is wrongly ahead most often:  0.6 %, without FluOutlook-MechAug
+met     3a. random sets: at least 5 % mostly wrong at 10, 20 or 50 weeks (p < .005):  23.5 % at 10, 17.3 % at 20, 1.3 % at 50
+met     3b. random sets: size formula within a factor of two for at least 80 % of them:  326 of 326
+met     4a. repaired test, upside-down comparisons: names the wrong model in at most 2.5 % of the sets:  0.17 %, t-test 21.46 %
+missed  4b. the same: names the right one at least as often as the t-test:  2.71 % against 16.43 %
+met     4c. repaired test, other comparisons: names the wrong model in at most 2.5 % of the sets:  0.08 %, t-test 3.28 %
+
+Beside the criteria
+  official     t-test                       p < 0.05: 1.6 % upside down, wrong in 3.6 % of sets, right in 56.1 %; p < 0.005: 5.1 % upside down, wrong in 1.8 % of sets, right in 42.2 %
+  official     mirror                       p < 0.05: 0.1 % upside down, wrong in 2.8 % of sets, right in 64.4 %; p < 0.005: 0.1 % upside down, wrong in 1.3 % of sets, right in 53.7 %
+  official     Diebold-Mariano              p < 0.05: 6.5 % upside down, wrong in 2.7 % of sets, right in 46.9 %; p < 0.005: 5.7 % upside down, wrong in 1.2 % of sets, right in 33.4 %
+  official     mirror, Diebold-Mariano      p < 0.05: 0.1 % upside down, wrong in 1.5 % of sets, right in 58.2 %; p < 0.005: 0.2 % upside down, wrong in 0.7 % of sets, right in 46.3 %
+  official     borrowed from other seasons  p < 0.05: 0.0 % upside down, wrong in 0.1 % of sets, right in 18.3 %; p < 0.005: 0.0 % upside down, wrong in 0.0 % of sets, right in 0.0 %
+  official     mean alone                   p < 0.05: 0.0 % upside down, wrong in 14.2 % of sets, right in 85.8 %; p < 0.005: 0.0 % upside down, wrong in 14.2 % of sets, right in 85.8 %
+  official     mirror, mean alone           p < 0.05: 0.0 % upside down, wrong in 13.6 % of sets, right in 86.4 %; p < 0.005: 0.0 % upside down, wrong in 13.6 % of sets, right in 86.4 %
+  single bin   t-test                       p < 0.05: 0.1 % upside down, wrong in 2.6 % of sets, right in 58.0 %; p < 0.005: 0.6 % upside down, wrong in 1.1 % of sets, right in 40.9 %
+  single bin   mirror                       p < 0.05: 0.0 % upside down, wrong in 2.5 % of sets, right in 64.2 %; p < 0.005: 0.1 % upside down, wrong in 1.0 % of sets, right in 50.7 %
+  single bin   Diebold-Mariano              p < 0.05: 2.2 % upside down, wrong in 1.9 % of sets, right in 46.3 %; p < 0.005: 1.6 % upside down, wrong in 0.8 % of sets, right in 26.0 %
+  single bin   mirror, Diebold-Mariano      p < 0.05: 0.0 % upside down, wrong in 1.2 % of sets, right in 55.1 %; p < 0.005: 0.1 % upside down, wrong in 0.6 % of sets, right in 39.8 %
+  single bin   borrowed from other seasons  p < 0.05: 0.2 % upside down, wrong in 0.1 % of sets, right in 25.4 %; p < 0.005: 0.0 % upside down, wrong in 0.0 % of sets, right in 0.0 %
+  single bin   mean alone                   p < 0.05: 0.0 % upside down, wrong in 12.9 % of sets, right in 87.1 %; p < 0.005: 0.0 % upside down, wrong in 12.9 % of sets, right in 87.1 %
+  single bin   mirror, mean alone           p < 0.05: 0.0 % upside down, wrong in 13.1 % of sets, right in 86.9 %; p < 0.005: 0.0 % upside down, wrong in 13.1 % of sets, right in 86.9 %
+  by horizon: 1: 15 of 354, 2: 4 of 362, 3: 3 of 348, 4: 1 of 322
+  wrongly ahead: FluOutlook-MechAug 15, FluOutlook-Mech 7, Delphi-DeltaDensity1 1
+  upside down without one team at a time: CU 1.9 %, Delphi 2.2 %, FSNetwork 1.9 %, FluOutlook 0.1 %, FluX 1.7 %, LANL 1.6 %, Protea 1.8 %, ReichLab 2.1 %, UA 1.7 %

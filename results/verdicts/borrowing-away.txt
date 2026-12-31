@@ -1,0 +1,19 @@
+                         right               wrong             
+n                           10     20     50    10    20     50
+pairs    test                                                  
+affected Hall             4.44   9.47  17.59  4.53  2.86   1.30
+         Johnson          3.74   8.79  17.19  4.18  2.76   1.28
+         Wilcoxon         1.79   2.12   2.88  3.98  4.75   6.64
+         borrowed shape   6.47   9.70  17.01  1.80  1.11   0.63
+         sign test        0.55   0.89   0.67  3.75  9.68  17.66
+         t-test           1.72   4.30  11.72  2.94  2.07   1.11
+other    Hall            12.74  17.38  28.63  0.99  0.87   0.48
+         Johnson         11.77  16.33  27.59  1.04  0.93   0.50
+         Wilcoxon        12.98  22.21  40.15  0.58  0.39   0.21
+         borrowed shape   9.77  14.90  27.49  0.68  0.48   0.28
+         sign test       10.12  24.51  40.26  0.30  0.46   0.35
+         t-test          12.57  18.26  29.37  0.46  0.38   0.25 
+
+affected pairs: borrowed shape names the wrong model in at most 2.5 % of test sets: met
+affected pairs: and the right one at least as often as the t-test:              met
+other pairs:    borrowed shape names the wrong model in at most 2.5 %:            met

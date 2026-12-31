@@ -1,0 +1,494 @@
+{
+ "what": "the most downloaded image classifiers with 1000 classes",
+ "ranked": "2026-12-23",
+ "not_built": [
+  "regnety_032.ra_in1k",
+  "regnety_002.pycls_in1k"
+ ],
+ "photographs": {
+  "imagenet-v2": "https://huggingface.co/datasets/vaishaal/ImageNetV2/resolve/main/imagenetv2-matched-frequency.tar.gz",
+  "imagenet-a": "https://people.eecs.berkeley.edu/~hendrycks/imagenet-a.tar"
+ },
+ "models": [
+  {
+   "name": "tf_efficientnetv2_s.in21k_ft_in1k",
+   "repository": "timm/tf_efficientnetv2_s.in21k_ft_in1k",
+   "revision": "ea9abc143ea2b9d8e1ec1de277bce02149b9cf0e",
+   "downloads": 7277939,
+   "mb": 86.5,
+   "pixels": 300
+  },
+  {
+   "name": "efficientnetv2_rw_s.ra2_in1k",
+   "repository": "timm/efficientnetv2_rw_s.ra2_in1k",
+   "revision": "ee38fe1c4e8ca084db9b6ec22c3d6a7d02990704",
+   "downloads": 3419929,
+   "mb": 96.4,
+   "pixels": 288
+  },
+  {
+   "name": "resnet18.a1_in1k",
+   "repository": "timm/resnet18.a1_in1k",
+   "revision": "491b427b45c94c7fb0e78b5474cc919aff584bbf",
+   "downloads": 1789345,
+   "mb": 46.8,
+   "pixels": 224
+  },
+  {
+   "name": "resnet50.a1_in1k",
+   "repository": "timm/resnet50.a1_in1k",
+   "revision": "767268603ca0cb0bfe326fa87277f19c419566ef",
+   "downloads": 1552737,
+   "mb": 102.4,
+   "pixels": 224
+  },
+  {
+   "name": "edgenext_small.usi_in1k",
+   "repository": "timm/edgenext_small.usi_in1k",
+   "revision": "81bd8f2ee56330bdf6a7a2e47e1b2b82eb34f978",
+   "downloads": 808660,
+   "mb": 22.3,
+   "pixels": 256
+  },
+  {
+   "name": "repvgg_a0.rvgg_in1k",
+   "repository": "timm/repvgg_a0.rvgg_in1k",
+   "revision": "e292d220aa8b811232037f8aa6d6c8c552dbd0c0",
+   "downloads": 664541,
+   "mb": 36.5,
+   "pixels": 224
+  },
+  {
+   "name": "efficientnet_b3.ra2_in1k",
+   "repository": "timm/efficientnet_b3.ra2_in1k",
+   "revision": "0366a75518620e0f2077789202073759f2d61393",
+   "downloads": 565534,
+   "mb": 49.3,
+   "pixels": 288
+  },
+  {
+   "name": "efficientnet_b0.ra_in1k",
+   "repository": "timm/efficientnet_b0.ra_in1k",
+   "revision": "1b5383e5f79cc0f7fc067e372f8f26a5fa73f26a",
+   "downloads": 531533,
+   "mb": 21.3,
+   "pixels": 224
+  },
+  {
+   "name": "resnet34.a1_in1k",
+   "repository": "timm/resnet34.a1_in1k",
+   "revision": "0e8757122c4c09b15fb9300c0fd09b3fe89e28bf",
+   "downloads": 500933,
+   "mb": 87.3,
+   "pixels": 224
+  },
+  {
+   "name": "convnext_tiny.in12k_ft_in1k",
+   "repository": "timm/convnext_tiny.in12k_ft_in1k",
+   "revision": "aa096f03029c7f0ec052013f64c819b34f8ad790",
+   "downloads": 439555,
+   "mb": 114.4,
+   "pixels": 224
+  },
+  {
+   "name": "resnet18.a3_in1k",
+   "repository": "timm/resnet18.a3_in1k",
+   "revision": "033fbbcc3d67744ed61e1028b131bd7dea9397d5",
+   "downloads": 407016,
+   "mb": 46.8,
+   "pixels": 160
+  },
+  {
+   "name": "mobilenetv4_conv_small.e2400_r224_in1k",
+   "repository": "timm/mobilenetv4_conv_small.e2400_r224_in1k",
+   "revision": "331fb803779522b685cf942e15f914fb6741c1eb",
+   "downloads": 403643,
+   "mb": 15.2,
+   "pixels": 224
+  },
+  {
+   "name": "vit_tiny_patch16_224.augreg_in21k_ft_in1k",
+   "repository": "timm/vit_tiny_patch16_224.augreg_in21k_ft_in1k",
+   "revision": "7d3afdd0cf93ad84d986eb2d6bcc5812ebd0b106",
+   "downloads": 318170,
+   "mb": 22.9,
+   "pixels": 224
+  },
+  {
+   "name": "vit_small_patch16_224.augreg_in21k_ft_in1k",
+   "repository": "timm/vit_small_patch16_224.augreg_in21k_ft_in1k",
+   "revision": "7e2c55630205e1266030f18370f4c6ed1a514b52",
+   "downloads": 300927,
+   "mb": 88.2,
+   "pixels": 224
+  },
+  {
+   "name": "convnext_tiny.fb_in22k_ft_in1k",
+   "repository": "timm/convnext_tiny.fb_in22k_ft_in1k",
+   "revision": "bc48a87f119bae1b06418f5340bfa97ef75d4609",
+   "downloads": 251530,
+   "mb": 114.4,
+   "pixels": 224
+  },
+  {
+   "name": "deit_small_patch16_224.fb_in1k",
+   "repository": "timm/deit_small_patch16_224.fb_in1k",
+   "revision": "91327a9c99f98fe6b524cd4d397b7226b80e1365",
+   "downloads": 207212,
+   "mb": 88.2,
+   "pixels": 224
+  },
+  {
+   "name": "resnet50.fb_swsl_ig1b_ft_in1k",
+   "repository": "timm/resnet50.fb_swsl_ig1b_ft_in1k",
+   "revision": "db15d80e1377d8389fa2ab973174175dd36b8a57",
+   "downloads": 169912,
+   "mb": 102.4,
+   "pixels": 224
+  },
+  {
+   "name": "convnextv2_tiny.fcmae_ft_in1k",
+   "repository": "timm/convnextv2_tiny.fcmae_ft_in1k",
+   "revision": "508caf1bc24fd02c69d15778b994e808670dbc28",
+   "downloads": 169190,
+   "mb": 114.5,
+   "pixels": 224
+  },
+  {
+   "name": "swin_tiny_patch4_window7_224.ms_in1k",
+   "repository": "timm/swin_tiny_patch4_window7_224.ms_in1k",
+   "revision": "4cc3a7275b50b53a7bec45f32c236ebe64227cff",
+   "downloads": 134353,
+   "mb": 114.3,
+   "pixels": 224
+  },
+  {
+   "name": "tf_mobilenetv3_large_minimal_100.in1k",
+   "repository": "timm/tf_mobilenetv3_large_minimal_100.in1k",
+   "revision": "3ed7bdd96cf26c2055bea283c3405704bf0a7981",
+   "downloads": 128415,
+   "mb": 15.8,
+   "pixels": 224
+  },
+  {
+   "name": "convnextv2_tiny.fcmae_ft_in22k_in1k",
+   "repository": "timm/convnextv2_tiny.fcmae_ft_in22k_in1k",
+   "revision": "b1dd46230e80bf4cc3fa0c3c905db2c3ec53a817",
+   "downloads": 111270,
+   "mb": 114.5,
+   "pixels": 224
+  },
+  {
+   "name": "mobilenetv3_large_100.ra_in1k",
+   "repository": "timm/mobilenetv3_large_100.ra_in1k",
+   "revision": "96f46a1c52932f27492dff66c72378eb99b443a7",
+   "downloads": 110420,
+   "mb": 22.0,
+   "pixels": 224
+  },
+  {
+   "name": "fastvit_t8.apple_in1k",
+   "repository": "timm/fastvit_t8.apple_in1k",
+   "revision": "cbc6c66a249060c66b8236284c7c3998e900e944",
+   "downloads": 92933,
+   "mb": 16.2,
+   "pixels": 256
+  },
+  {
+   "name": "mobilenetv3_small_100.lamb_in1k",
+   "repository": "timm/mobilenetv3_small_100.lamb_in1k",
+   "revision": "76b303ec28c466e9df37f4745dfb7aef20ab87ae",
+   "downloads": 85954,
+   "mb": 10.2,
+   "pixels": 224
+  },
+  {
+   "name": "tf_mobilenetv3_small_minimal_100.in1k",
+   "repository": "timm/tf_mobilenetv3_small_minimal_100.in1k",
+   "revision": "0b16b3a73403a011e0961d90c072d9b30bf95a80",
+   "downloads": 84819,
+   "mb": 8.2,
+   "pixels": 224
+  },
+  {
+   "name": "repvit_m1.dist_in1k",
+   "repository": "timm/repvit_m1.dist_in1k",
+   "revision": "55e64695f26bb1711730f916e557b464fb46478d",
+   "downloads": 80927,
+   "mb": 22.1,
+   "pixels": 224
+  },
+  {
+   "name": "densenet201.tv_in1k",
+   "repository": "timm/densenet201.tv_in1k",
+   "revision": "8d2e0f14ef7363343a1a15d6535db01e161ab3a9",
+   "downloads": 80545,
+   "mb": 81.0,
+   "pixels": 224
+  },
+  {
+   "name": "swinv2_cr_tiny_ns_224.sw_in1k",
+   "repository": "timm/swinv2_cr_tiny_ns_224.sw_in1k",
+   "revision": "3f3619088ba257e58a38212c18b310550697d7a3",
+   "downloads": 75851,
+   "mb": 114.4,
+   "pixels": 224
+  },
+  {
+   "name": "deit_tiny_patch16_224.fb_in1k",
+   "repository": "timm/deit_tiny_patch16_224.fb_in1k",
+   "revision": "80e968688553f219e4a86f940ed945a23709c16f",
+   "downloads": 74694,
+   "mb": 22.9,
+   "pixels": 224
+  },
+  {
+   "name": "convnext_tiny.fb_in1k",
+   "repository": "timm/convnext_tiny.fb_in1k",
+   "revision": "b43a6303c9fcf176d2d707478a128c2c91e93528",
+   "downloads": 73385,
+   "mb": 114.4,
+   "pixels": 224
+  },
+  {
+   "name": "mobilevit_s.cvnets_in1k",
+   "repository": "timm/mobilevit_s.cvnets_in1k",
+   "revision": "b531fe564ef88515b1aa1743ad4c40452b9f80ee",
+   "downloads": 67443,
+   "mb": 22.4,
+   "pixels": 256
+  },
+  {
+   "name": "convnext_pico.d1_in1k",
+   "repository": "timm/convnext_pico.d1_in1k",
+   "revision": "0d879cb0cfd9b851a13f007d3ed170dd049f1476",
+   "downloads": 64816,
+   "mb": 36.2,
+   "pixels": 224
+  },
+  {
+   "name": "resnet18.tv_in1k",
+   "repository": "timm/resnet18.tv_in1k",
+   "revision": "bbd144b3e5565108aad885f145491d11bc6ce807",
+   "downloads": 64044,
+   "mb": 46.8,
+   "pixels": 224
+  },
+  {
+   "name": "mobilenetv2_100.ra_in1k",
+   "repository": "timm/mobilenetv2_100.ra_in1k",
+   "revision": "5afa12513b048c79b9147a5d210e9bdc50035481",
+   "downloads": 63947,
+   "mb": 14.2,
+   "pixels": 224
+  },
+  {
+   "name": "convnext_atto.d2_in1k",
+   "repository": "timm/convnext_atto.d2_in1k",
+   "revision": "435c0a8d02d5b872e90c8cde36887465982cb399",
+   "downloads": 63188,
+   "mb": 14.8,
+   "pixels": 224
+  },
+  {
+   "name": "hrnet_w18.ms_aug_in1k",
+   "repository": "timm/hrnet_w18.ms_aug_in1k",
+   "revision": "7e2c5583769f54514fd87e3ba9de408e33eaba0f",
+   "downloads": 59816,
+   "mb": 85.4,
+   "pixels": 224
+  },
+  {
+   "name": "resnest14d.gluon_in1k",
+   "repository": "timm/resnest14d.gluon_in1k",
+   "revision": "b4997ec7e30ee4b3ecfb21d2282ef477d73fc19c",
+   "downloads": 58865,
+   "mb": 42.5,
+   "pixels": 224
+  },
+  {
+   "name": "resnet50.tv_in1k",
+   "repository": "timm/resnet50.tv_in1k",
+   "revision": "78f3ecfdb38e06d9b8397f662e7ab8fee96026fa",
+   "downloads": 53799,
+   "mb": 102.4,
+   "pixels": 224
+  },
+  {
+   "name": "vit_tiny_r_s16_p8_224.augreg_in21k_ft_in1k",
+   "repository": "timm/vit_tiny_r_s16_p8_224.augreg_in21k_ft_in1k",
+   "revision": "ba085cf584fa2b6b12e96d698aedc0fe6c0eacc7",
+   "downloads": 52853,
+   "mb": 25.4,
+   "pixels": 224
+  },
+  {
+   "name": "convnextv2_pico.fcmae_ft_in1k",
+   "repository": "timm/convnextv2_pico.fcmae_ft_in1k",
+   "revision": "487fca19792ca49f7c60ddf306b7bc9b052d8305",
+   "downloads": 50368,
+   "mb": 36.3,
+   "pixels": 224
+  },
+  {
+   "name": "densenet121.ra_in1k",
+   "repository": "timm/densenet121.ra_in1k",
+   "revision": "92007b6200e0b4a4fe68cb4e3947022a928aaaae",
+   "downloads": 49661,
+   "mb": 32.3,
+   "pixels": 224
+  },
+  {
+   "name": "tf_efficientnet_b0.ns_jft_in1k",
+   "repository": "timm/tf_efficientnet_b0.ns_jft_in1k",
+   "revision": "625afb926af7ee851c12bdfef4520d7b2ba679d5",
+   "downloads": 47919,
+   "mb": 21.3,
+   "pixels": 224
+  },
+  {
+   "name": "mobilenetv3_small_050.lamb_in1k",
+   "repository": "timm/mobilenetv3_small_050.lamb_in1k",
+   "revision": "5188129022623c1fd7e36401459eda145a81d7e9",
+   "downloads": 47271,
+   "mb": 6.4,
+   "pixels": 224
+  },
+  {
+   "name": "convnextv2_nano.fcmae_ft_in22k_in1k",
+   "repository": "timm/convnextv2_nano.fcmae_ft_in22k_in1k",
+   "revision": "aacb23b94d2adf0b206df6c8a75798b672183d6d",
+   "downloads": 44621,
+   "mb": 62.5,
+   "pixels": 224
+  },
+  {
+   "name": "tf_efficientnetv2_b0.in1k",
+   "repository": "timm/tf_efficientnetv2_b0.in1k",
+   "revision": "30b1df5883752d711e047538d9b01db797782818",
+   "downloads": 42730,
+   "mb": 28.8,
+   "pixels": 192
+  },
+  {
+   "name": "convnext_nano.in12k_ft_in1k",
+   "repository": "timm/convnext_nano.in12k_ft_in1k",
+   "revision": "f185680dbe452e7d20db71f4e5020b89fe708945",
+   "downloads": 42263,
+   "mb": 62.4,
+   "pixels": 224
+  },
+  {
+   "name": "tf_efficientnet_lite0.in1k",
+   "repository": "timm/tf_efficientnet_lite0.in1k",
+   "revision": "e074755b39c3cd8ca77d917a7cfb62e70da6bf88",
+   "downloads": 38957,
+   "mb": 18.8,
+   "pixels": 224
+  },
+  {
+   "name": "rexnet_150.nav_in1k",
+   "repository": "timm/rexnet_150.nav_in1k",
+   "revision": "d8c6735808195e0af84bcbb28ec70a25840d1dc4",
+   "downloads": 38923,
+   "mb": 39.2,
+   "pixels": 224
+  },
+  {
+   "name": "resnet34d.ra2_in1k",
+   "repository": "timm/resnet34d.ra2_in1k",
+   "revision": "a5413743ca8b64733faaab21d68820b410c66acb",
+   "downloads": 35660,
+   "mb": 87.3,
+   "pixels": 224
+  },
+  {
+   "name": "resnet34.tv_in1k",
+   "repository": "timm/resnet34.tv_in1k",
+   "revision": "1b7b21cca82ff974d341713f777bf740c2db38c4",
+   "downloads": 35108,
+   "mb": 87.3,
+   "pixels": 224
+  },
+  {
+   "name": "mobilenetv3_small_075.lamb_in1k",
+   "repository": "timm/mobilenetv3_small_075.lamb_in1k",
+   "revision": "fa65a043c25690a5779ff856052a5ae55ec03eda",
+   "downloads": 34130,
+   "mb": 8.2,
+   "pixels": 224
+  },
+  {
+   "name": "mobilenetv4_conv_medium.e500_r256_in1k",
+   "repository": "timm/mobilenetv4_conv_medium.e500_r256_in1k",
+   "revision": "ad66898c045c1b5223ea3f2c0830b74cf2e75bac",
+   "downloads": 31286,
+   "mb": 39.1,
+   "pixels": 256
+  },
+  {
+   "name": "resnext50_32x4d.a1h_in1k",
+   "repository": "timm/resnext50_32x4d.a1h_in1k",
+   "revision": "cc736cb0940158d05966023116d90fca4c38dae3",
+   "downloads": 27558,
+   "mb": 100.4,
+   "pixels": 224
+  },
+  {
+   "name": "pvt_v2_b2.in1k",
+   "repository": "timm/pvt_v2_b2.in1k",
+   "revision": "8dca9e485d6a3cb612437d39e3c2f4295d96bede",
+   "downloads": 27078,
+   "mb": 101.5,
+   "pixels": 224
+  },
+  {
+   "name": "inception_v3.tv_in1k",
+   "repository": "timm/inception_v3.tv_in1k",
+   "revision": "393d84cc85c467d8fbc0dc81a65c04e87a32572c",
+   "downloads": 26710,
+   "mb": 95.5,
+   "pixels": 299
+  },
+  {
+   "name": "swin_tiny_patch4_window7_224.ms_in22k_ft_in1k",
+   "repository": "timm/swin_tiny_patch4_window7_224.ms_in22k_ft_in1k",
+   "revision": "d80a6aa3419a7f825d780d7dfe7fbf78f4a65039",
+   "downloads": 25456,
+   "mb": 114.3,
+   "pixels": 224
+  },
+  {
+   "name": "tf_efficientnet_b1.ns_jft_in1k",
+   "repository": "timm/tf_efficientnet_b1.ns_jft_in1k",
+   "revision": "b709e4866ccb8a3ce817bbdfef5326d3fb8b6981",
+   "downloads": 24486,
+   "mb": 31.4,
+   "pixels": 240
+  },
+  {
+   "name": "efficientnet_b2.ra_in1k",
+   "repository": "timm/efficientnet_b2.ra_in1k",
+   "revision": "3577c4a7d84723645311bb5a9e5086f1b62ec8e2",
+   "downloads": 23879,
+   "mb": 36.7,
+   "pixels": 256
+  },
+  {
+   "name": "resnet50.ram_in1k",
+   "repository": "timm/resnet50.ram_in1k",
+   "revision": "6e2446dfff2a12859ab4c1b2dc5cb3d95fccab8f",
+   "downloads": 23841,
+   "mb": 102.4,
+   "pixels": 224
+  },
+  {
+   "name": "tf_efficientnet_b3.ns_jft_in1k",
+   "repository": "timm/tf_efficientnet_b3.ns_jft_in1k",
+   "revision": "c535b7f55accd867106cecfa1c96ac984b8348fe",
+   "downloads": 23188,
+   "mb": 49.3,
+   "pixels": 300
+  }
+ ]
+}

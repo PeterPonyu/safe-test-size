@@ -1,0 +1,7 @@
+questions: 161 clear pairs of 19 competitors; 2 affected, 0 of 163 after recalibration
+
+1. at least 5 % of clear pairs mostly wrong at one size up to 50:  missed   1.2 % at 10, 0.6 % at 20, 0.0 % at 50
+2. size law within a factor of 2 for at least 80 % of them:  met   2 of 2
+3. the first rule holds without the most frequent false winner:  missed   0.0 % at most, without microsoft/phi-1_5
+
+Wrongly winning, number of pairs: microsoft/phi-1_5 2

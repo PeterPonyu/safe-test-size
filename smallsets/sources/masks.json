@@ -1,0 +1,38 @@
+{
+ "what": "HAM10000: 10,015 photographs of pigmented skin lesions with one outline each",
+ "licence": "CC BY-NC 4.0",
+ "cite": [
+  "Tschandl, Rosendahl, Kittler 2018, doi 10.1038/sdata.2018.161 (photographs)",
+  "Tschandl et al. 2020, doi 10.1038/s41591-020-0942-0 (outlines)"
+ ],
+ "files": [
+  [
+   "outlines.zip",
+   "https://www.kaggle.com/api/v1/datasets/download/tschandl/ham10000-lesion-segmentations",
+   10766207,
+   "md5",
+   "da2379c0e6c9ed86eecddeada2d24186"
+  ],
+  [
+   "lesions.csv",
+   "https://isic-archive.s3.amazonaws.com/challenges/2018/ISIC2018_Task3_Training_LesionGroupings.csv",
+   492996,
+   "md5",
+   "9517b6aa6902d6c27e234bac8279a64a"
+  ],
+  [
+   "diagnoses.zip",
+   "https://isic-archive.s3.amazonaws.com/challenges/2018/ISIC2018_Task3_Training_GroundTruth.zip",
+   36681,
+   "md5",
+   "8302427e4ce0c107559531b9f444abe9"
+  ],
+  [
+   "photographs.zip",
+   "https://isic-archive.s3.amazonaws.com/challenges/2018/ISIC2018_Task3_Training_Input.zip",
+   2771732744,
+   "md5 of 50 MiB parts",
+   "9b312b624f6fac8bc3b8356e6cc68d75-53"
+  ]
+ ]
+}

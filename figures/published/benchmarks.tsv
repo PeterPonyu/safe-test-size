@@ -1,0 +1,42 @@
+name	kind	test	best	second	source
+Food-101	photographs	25250	95.9	95.2	Radford 2021, linear probes, Table 10
+CIFAR-10	photographs	10000	99.50	99.42	Dosovitskiy 2021, Table 2
+CIFAR-100	photographs	10000	94.55	93.90	Dosovitskiy 2021, Table 2
+Birdsnap	photographs	2149	79.9	78.5	Radford 2021, linear probes, Table 10
+SUN397	photographs	19850	82.2	81.8	Radford 2021, linear probes, Table 10
+Stanford Cars	photographs	8041	91.5	90.9	Radford 2021, linear probes, Table 10
+FGVC Aircraft	photographs	3333	72.3	71.6	Radford 2021, linear probes, Table 10
+Textures	photographs	1880	83.0	82.5	Radford 2021, linear probes, Table 10
+Oxford Pets	photographs	3669	97.56	97.32	Dosovitskiy 2021, Table 2
+Flowers-102	photographs	6149	99.74	99.68	Dosovitskiy 2021, Table 2
+STL-10	photographs	8000	99.7	99.7	Radford 2021, linear probes, Table 10
+UCF101	photographs	1794	92.0	91.5	Radford 2021, linear probes, Table 10
+ImageNet	photographs	50000	88.55	88.5	Dosovitskiy 2021, Table 2
+Country211	photographs	21100	46.4	42.9	Radford 2021, linear probes, Table 10
+MNIST	signs	10000	99.82	99.80	An 2020, single networks, Table 1
+LFW	signs	6000	99.83	99.73	Deng 2019, Table 4
+FER2013	signs	3574	72.9	72.2	Radford 2021, linear probes, Table 10
+KITTI distance	signs	711	76.4	76.1	Radford 2021, linear probes, Table 10
+CLEVR counts	signs	500	62.7	60.3	Radford 2021, linear probes, Table 10
+Rendered SST-2	signs	1821	81.2	80.8	Radford 2021, linear probes, Table 10
+EuroSAT	satellite	5000	98.2	98.2	Radford 2021, linear probes, Table 10
+RESISC45	satellite	25200	94.9	94.1	Radford 2021, linear probes, Table 10
+PatchCamelyon	medical	32768	87.0	86.8	Radford 2021, linear probes, Table 10
+PathMNIST	medical	7180	91.1	90.9	Yang 2023, Table 3
+DermaMNIST	medical	2005	76.8	75.4	Yang 2023, Table 3
+OCTMNIST	medical	1000	77.6	77.1	Yang 2023, Table 3
+PneumoniaMNIST	medical	624	94.6	88.4	Yang 2023, Table 3
+RetinaMNIST	medical	400	53.1	52.8	Yang 2023, Table 3
+BreastMNIST	medical	156	86.3	86.1	Yang 2023, Table 3
+BloodMNIST	medical	3421	96.6	96.3	Yang 2023, Table 3
+TissueMNIST	medical	47280	70.3	68.1	Yang 2023, Table 3
+OrganAMNIST	medical	17778	95.1	94.7	Yang 2023, Table 3
+OrganCMNIST	medical	8268	92.0	91.1	Yang 2023, Table 3
+OrganSMNIST	medical	8829	81.3	78.5	Yang 2023, Table 3
+OrganMNIST3D	medical	610	90.7	90.0	Yang 2023, Table 4
+NoduleMNIST3D	medical	310	87.4	84.8	Yang 2023, Table 4
+FractureMNIST3D	medical	240	51.7	50.8	Yang 2023, Table 4
+AdrenalMNIST3D	medical	298	80.2	77.2	Yang 2023, Table 4
+VesselMNIST3D	medical	382	92.8	91.8	Yang 2023, Table 4
+SynapseMNIST3D	medical	352	79.5	74.5	Yang 2023, Table 4
+GTSRB	signs	12630	99.71	99.65	Arcos-García 2018, Table 6

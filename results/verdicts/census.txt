@@ -1,0 +1,39 @@
+census: 13 data sets, 396 clear pairs of ordinary models tuned for log loss (4 more were clear over rows but not over areas)
+
+               bad_10  bad_20  bad_50  pairs  cases
+data                                               
+coverage-ca      10.3    10.3     0.0     29      3
+coverage-ny      12.5     6.2     6.2     32      4
+coverage-tx      20.0    20.0    10.0     30      6
+employment-ca    12.1     9.1     3.0     33      4
+employment-ny     6.2     6.2     6.2     32      2
+employment-tx     2.9     2.9     0.0     34      1
+income-ca        15.6     9.4     6.2     32      5
+mobility-ca      30.8    30.8    23.1     26      8
+mobility-ny      11.1     7.4     7.4     27      3
+mobility-tx      27.6    17.2     6.9     29      8
+travel-ca        23.3    16.7     6.7     30      7
+travel-ny        18.8    18.8    12.5     32      6
+travel-tx         0.0     0.0     0.0     30      0 
+
+1. at least 5 % of clear pairs mostly wrong at one size up to 50:  met   14.7 % at 10, 11.9 % at 20, 6.8 % at 50
+2. size law within a factor of 2 for at least 80 % of cases:   met   57 of 57, median ratio 0.96
+
+Beside the criteria
+  log loss  as trained    396 clear pairs,  57 cases; mostly wrong at 10/20/50: 14.7 / 11.9 / 6.8 %; law 57 of 57; wrongly winning: {'neural net': np.int64(29), 'decision tree': np.int64(17), 'nearest neighbours': np.int64(9), 'boosting': np.int64(1), 'logistic regression': np.int64(1)}
+  log loss  recalibrated  403 clear pairs,   2 cases; mostly wrong at 10/20/50: 0.3 / 0.5 / 0.0 %; law 2 of 2; wrongly winning: {'neural net': np.int64(1), 'base rate': np.int64(1)}
+  accuracy  as trained    400 clear pairs, 100 cases; mostly wrong at 10/20/50: 24.5 / 17.7 / 9.3 %; law 100 of 100; wrongly winning: {'neural net': np.int64(26), 'nearest neighbours': np.int64(24), 'decision tree': np.int64(21), 'naive Bayes': np.int64(20), 'extra trees': np.int64(3), 'random forest': np.int64(3), 'logistic regression': np.int64(2), 'boosting': np.int64(1)}
+  accuracy  recalibrated  394 clear pairs,   2 cases; mostly wrong at 10/20/50: 0.2 / 0.0 / 0.2 %; law 2 of 2; wrongly winning: {'nearest neighbours': np.int64(2)}
+  defaults  as trained    438 clear pairs, 187 cases; mostly wrong at 10/20/50: 40.6 / 27.0 / 11.4 %; law 176 of 187; wrongly winning: {'neural net': np.int64(58), 'nearest neighbours': np.int64(46), 'naive Bayes': np.int64(30), 'decision tree': np.int64(24), 'extra trees': np.int64(23), 'random forest': np.int64(5), 'boosting': np.int64(1)}
+  defaults  recalibrated  426 clear pairs,   4 cases; mostly wrong at 10/20/50: 0.7 / 0.2 / 0.2 %; law 4 of 4; wrongly winning: {'decision tree': np.int64(3), 'base rate': np.int64(1)}
+
+  leaving one model family out (tuned for log loss, as trained):
+    without base rate            mostly wrong at 10/20/50: 19.5 / 15.8 / 9.0 %; 57 cases; law 57 of 57
+    without boosting             mostly wrong at 10/20/50: 14.7 / 12.2 / 7.2 %; 45 cases; law 45 of 45
+    without decision tree        mostly wrong at 10/20/50: 12.4 / 10.1 / 6.2 %; 37 cases; law 37 of 37
+    without extra trees          mostly wrong at 10/20/50: 12.9 / 10.0 / 5.6 %; 40 cases; law 40 of 40
+    without logistic regression  mostly wrong at 10/20/50: 16.0 / 13.2 / 7.4 %; 50 cases; law 50 of 50
+    without naive Bayes          mostly wrong at 10/20/50: 19.1 / 15.4 / 8.6 %; 56 cases; law 56 of 56
+    without nearest neighbours   mostly wrong at 10/20/50: 15.6 / 13.3 / 8.4 %; 46 cases; law 46 of 46
+    without neural net           mostly wrong at 10/20/50: 9.0 / 6.2 / 2.2 %; 28 cases; law 28 of 28
+    without random forest        mostly wrong at 10/20/50: 13.4 / 11.4 / 6.7 %; 40 cases; law 40 of 40

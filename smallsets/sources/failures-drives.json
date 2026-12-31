@@ -1,0 +1,22 @@
+{
+ "sources": {
+  "drives": "https://f001.backblazeb2.com/file/Backblaze-Hard-Drive-Data/data_Q1_2024.zip"
+ },
+ "raw": {
+  "drives-failed.json": "e43925e455e06f33bb4323955be350550e3e71ba84e6bacf190951cb861220b4",
+  "drives-first-day.csv": "b87027f905ee2216f5730fdc8601987c46e540ddf287a756e1e5069f4f6111c6"
+ },
+ "tables": [
+  {
+   "name": "drives Backblaze",
+   "field": "drives",
+   "file": "drives-Backblaze.npz",
+   "rows": 274660,
+   "columns": 38,
+   "failed": 0.00339,
+   "blocks": 215,
+   "missing": 0.089,
+   "sha256": "8376eb39b4e8bd80cc6e839d60c033473d8f5350919be23c9b28030f375529ad"
+  }
+ ]
+}
